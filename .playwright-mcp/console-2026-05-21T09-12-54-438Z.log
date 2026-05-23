@@ -1,0 +1,5 @@
+[   57831ms] [LOG] WebSocket已连接 @ http://localhost:5173/src/utils/websocket.ts?t=1779353801766:16
+[  691308ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/ws/info?t=1779355465740:0
+[  696337ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/ws/info?t=1779355470754:0
+[  701358ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/ws/info?t=1779355475781:0
+[  706480ms] [LOG] WebSocket已连接 @ http://localhost:5173/src/utils/websocket.ts?t=1779353801766:16

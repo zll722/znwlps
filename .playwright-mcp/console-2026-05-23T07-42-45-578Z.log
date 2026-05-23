@@ -1,0 +1,19 @@
+[     590ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5173/favicon.ico:0
+[     749ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ http://localhost:5173/api/admin/stat/overview:0
+[     752ms] [WARNING] [Vue warn]: Unhandled error during execution of mounted hook 
+  at <Dashboard onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElMain class="main-content" > 
+  at <ElContainer> 
+  at <ElContainer class="admin-layout" > 
+  at <AdminLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[     754ms] AxiosError: Request failed with status code 401
+    at settle (http://localhost:5173/node_modules/.vite/deps/axios.js?v=fe163a2f:1441:12)
+    at XMLHttpRequest.onloadend (http://localhost:5173/node_modules/.vite/deps/axios.js?v=fe163a2f:1845:7)
+    at Axios.request (http://localhost:5173/node_modules/.vite/deps/axios.js?v=fe163a2f:2670:41)
+    at async loadOverview (http://localhost:5173/src/views/admin/Dashboard.vue?t=1779521942898:39:20)
+    at async http://localhost:5173/src/views/admin/Dashboard.vue?t=1779521942898:142:7
+[   16774ms] [LOG] WebSocket已连接 @ http://localhost:5173/src/utils/websocket.ts:20

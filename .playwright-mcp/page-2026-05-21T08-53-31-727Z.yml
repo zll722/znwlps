@@ -1,0 +1,40 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - heading "智能物流配送系统" [level=1] [ref=e10]
+      - paragraph [ref=e11]: 高效 · 智能 · 可靠
+    - generic [ref=e12]:
+      - generic [ref=e16]:
+        - img [ref=e19]
+        - textbox "请输入手机号/用户名" [ref=e21]: admin
+      - generic [ref=e25]:
+        - img [ref=e28]
+        - textbox "请输入密码" [ref=e31]: admin123
+        - img [ref=e66] [cursor=pointer]
+      - generic [ref=e32]:
+        - generic [ref=e33]: 登录身份：
+        - radiogroup "radio-group" [ref=e34]:
+          - generic [ref=e35] [cursor=pointer]:
+            - radio "普通用户" [ref=e37]
+            - generic [ref=e39]: 普通用户
+          - generic [ref=e40] [cursor=pointer]:
+            - radio "配送员" [ref=e42]
+            - generic [ref=e44]: 配送员
+          - generic [ref=e45] [cursor=pointer]:
+            - radio "管理员" [checked] [ref=e47]
+            - generic [ref=e49]: 管理员
+      - button "登 录" [ref=e50] [cursor=pointer]:
+        - generic [ref=e51]: 登 录
+      - generic [ref=e52]:
+        - text: 还没有账号？
+        - generic [ref=e54] [cursor=pointer]: 立即注册
+      - separator [ref=e55]:
+        - generic [ref=e56]: 测试账号
+      - generic [ref=e57]:
+        - generic [ref=e59] [cursor=pointer]: "管理员: admin / admin123"
+        - generic [ref=e61] [cursor=pointer]: "用户: user1 / admin123"
+        - generic [ref=e63] [cursor=pointer]: "配送员: driver1 / admin123"
+  - alert [ref=e69]:
+    - img [ref=e71]
+    - paragraph [ref=e73]: 登录成功！

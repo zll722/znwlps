@@ -1,0 +1,100 @@
+- generic [ref=e74]:
+  - banner [ref=e75]:
+    - generic [ref=e76] [cursor=pointer]:
+      - img [ref=e78]
+      - generic [ref=e80]: 快速物流
+    - menubar [ref=e81]:
+      - menuitem "首页" [ref=e82] [cursor=pointer]
+      - menuitem "寄件" [ref=e83] [cursor=pointer]
+      - menuitem "我的订单" [ref=e84] [cursor=pointer]
+      - menuitem "地址管理" [ref=e85] [cursor=pointer]
+    - generic [ref=e86]:
+      - img [ref=e89] [cursor=pointer]
+      - button "张三" [ref=e94] [cursor=pointer]:
+        - generic [ref=e96]: 张三
+  - main [ref=e97]:
+    - generic [ref=e210]:
+      - generic [ref=e211]:
+        - generic [ref=e212]:
+          - generic [ref=e214]:
+            - generic [ref=e215]: 订单详情
+            - generic:
+              - generic: 已签收
+          - generic [ref=e216]:
+            - table [ref=e219]:
+              - rowgroup [ref=e220]:
+                - row "订单号 LD1779354457869844" [ref=e221]:
+                  - cell "订单号" [ref=e222]
+                  - cell "LD1779354457869844" [ref=e223]
+                - row "寄件人 张三 / 13800138000 收件人 李四 / 13900139000" [ref=e224]:
+                  - cell "寄件人" [ref=e225]
+                  - cell "张三 / 13800138000" [ref=e226]
+                  - cell "收件人" [ref=e227]
+                  - cell "李四 / 13900139000" [ref=e228]
+                - row "寄件地址 北京市海淀区中关村大街1号" [ref=e229]:
+                  - cell "寄件地址" [ref=e230]
+                  - cell "北京市海淀区中关村大街1号" [ref=e231]
+                - row "收件地址 北京市朝阳区建国路88号" [ref=e232]:
+                  - cell "收件地址" [ref=e233]
+                  - cell "北京市朝阳区建国路88号" [ref=e234]
+                - row "物品类型 其他 重量 1 kg" [ref=e235]:
+                  - cell "物品类型" [ref=e236]
+                  - cell "其他" [ref=e237]
+                  - cell "重量" [ref=e238]
+                  - cell "1 kg" [ref=e239]
+                - row "距离 16.09 km 运费 ¥24.64" [ref=e240]:
+                  - cell "距离" [ref=e241]
+                  - cell "16.09 km" [ref=e242]
+                  - cell "运费" [ref=e243]
+                  - cell "¥24.64" [ref=e244]
+                - row "下单时间 2026-05-21 17:07 预计送达 2026-05-21 19:07" [ref=e245]:
+                  - cell "下单时间" [ref=e246]
+                  - cell "2026-05-21 17:07" [ref=e247]
+                  - cell "预计送达" [ref=e248]
+                  - cell "2026-05-21 19:07" [ref=e249]
+            - generic [ref=e250]:
+              - separator [ref=e251]:
+                - generic [ref=e252]: 配送员信息
+              - generic [ref=e255]:
+                - generic [ref=e256]: 李四
+                - generic [ref=e257]: "13822222222"
+            - button "已签收" [disabled] [ref=e259]:
+              - generic [ref=e260]: 已签收
+        - generic [ref=e261]:
+          - generic [ref=e262]: 订单评价
+          - generic [ref=e264]:
+            - generic [ref=e265]:
+              - generic [ref=e266]: 评分
+              - slider "评分" [ref=e268]:
+                - img [ref=e271] [cursor=pointer]
+                - img [ref=e275] [cursor=pointer]
+                - img [ref=e279] [cursor=pointer]
+                - img [ref=e283] [cursor=pointer]
+                - img [ref=e287] [cursor=pointer]
+            - generic [ref=e289]:
+              - generic [ref=e290]: 评价
+              - textbox "评价" [ref=e293]:
+                - /placeholder: 请对本次配送服务进行评价
+            - button "提交评价" [ref=e296] [cursor=pointer]:
+              - generic [ref=e297]: 提交评价
+      - generic [ref=e298]:
+        - generic [ref=e299]:
+          - generic [ref=e300]: 物流轨迹
+          - generic [ref=e301]:
+            - list
+            - generic [ref=e302]:
+              - img [ref=e304]
+              - paragraph [ref=e321]: 暂无轨迹信息
+        - generic [ref=e322]:
+          - generic [ref=e323]: 配送地图
+          - generic [ref=e325]:
+            - iframe [ref=e326]:
+              
+            - generic [ref=e328]:
+              - generic:
+                - generic "寄件地" [ref=e330]:
+                  - img [ref=e332]
+                - generic "收件地" [ref=e333]:
+                  - img [ref=e335]
+            - generic:
+              - img

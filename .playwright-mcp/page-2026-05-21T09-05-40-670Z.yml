@@ -1,0 +1,68 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e69]:
+    - banner [ref=e70]:
+      - generic [ref=e71] [cursor=pointer]:
+        - img [ref=e73]
+        - generic [ref=e75]: 快速物流
+      - menubar [ref=e76]:
+        - menuitem "首页" [ref=e77] [cursor=pointer]
+        - menuitem "寄件" [ref=e78] [cursor=pointer]
+        - menuitem "我的订单" [ref=e79] [cursor=pointer]
+        - menuitem "地址管理" [ref=e80] [cursor=pointer]
+      - generic [ref=e81]:
+        - img [ref=e84] [cursor=pointer]
+        - button "张三" [ref=e89] [cursor=pointer]:
+          - generic [ref=e91]: 张三
+    - main [ref=e92]:
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - generic [ref=e98]:
+            - generic [ref=e99]:
+              - heading "你好，张三 👋" [level=2] [ref=e100]
+              - paragraph [ref=e101]: 欢迎使用智能物流配送系统，快速寄件，安心等待。
+              - button "立即寄件" [ref=e102] [cursor=pointer]:
+                - generic [ref=e103]:
+                  - img [ref=e105]
+                  - text: 立即寄件
+            - img [ref=e108]
+          - generic [ref=e111]:
+            - generic [ref=e115]:
+              - img [ref=e117]
+              - generic [ref=e119]:
+                - generic [ref=e120]: "0"
+                - generic [ref=e121]: 进行中订单
+            - generic [ref=e125]:
+              - img [ref=e127]
+              - generic [ref=e130]:
+                - generic [ref=e131]: "0"
+                - generic [ref=e132]: 已完成
+            - generic [ref=e136]:
+              - img [ref=e138]
+              - generic [ref=e141]:
+                - generic [ref=e142]: "0"
+                - generic [ref=e143]: 已取消
+        - generic [ref=e144]:
+          - generic [ref=e146]:
+            - generic [ref=e147]: 最近订单
+            - generic [ref=e149] [cursor=pointer]: 查看全部
+          - generic [ref=e152]:
+            - table [ref=e154]:
+              - rowgroup [ref=e161]:
+                - row "订单号 收件地址 运费 状态 操作" [ref=e162]:
+                  - columnheader "订单号" [ref=e163]:
+                    - generic [ref=e164]: 订单号
+                  - columnheader "收件地址" [ref=e165]:
+                    - generic [ref=e166]: 收件地址
+                  - columnheader "运费" [ref=e167]:
+                    - generic [ref=e168]: 运费
+                  - columnheader "状态" [ref=e169]:
+                    - generic [ref=e170]: 状态
+                  - columnheader "操作" [ref=e171]:
+                    - generic [ref=e172]: 操作
+            - generic [ref=e176]:
+              - table:
+                - rowgroup
+              - generic [ref=e178]: 暂无数据
+  - alert [ref=e179]:
+    - img [ref=e181]
+    - paragraph [ref=e183]: 登录成功！

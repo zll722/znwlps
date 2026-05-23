@@ -1,0 +1,96 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+      - generic [ref=e9]: 快速物流
+    - menubar [ref=e10]:
+      - menuitem "首页" [ref=e11] [cursor=pointer]
+      - menuitem "寄件" [ref=e12] [cursor=pointer]
+      - menuitem "我的订单" [ref=e13] [cursor=pointer]
+      - menuitem "地址管理" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - img [ref=e18] [cursor=pointer]
+      - button "张三" [ref=e23] [cursor=pointer]:
+        - generic [ref=e25]: 张三
+  - main [ref=e26]:
+    - generic [ref=e28]:
+      - generic [ref=e30]:
+        - generic [ref=e31]: 填写寄件信息
+        - generic [ref=e33]:
+          - separator [ref=e34]:
+            - generic [ref=e35]: 寄件方信息
+          - generic [ref=e36]:
+            - generic [ref=e37]: "* 寄件人"
+            - textbox "* 寄件人" [ref=e41]:
+              - /placeholder: 寄件人姓名
+              - text: 张三
+          - generic [ref=e42]:
+            - generic [ref=e43]: "* 联系电话"
+            - textbox "* 联系电话" [ref=e47]:
+              - /placeholder: 寄件人手机号
+              - text: "13800138000"
+          - generic [ref=e48]:
+            - generic [ref=e49]: "* 寄件地址"
+            - textbox "* 寄件地址" [ref=e53]:
+              - /placeholder: 详细地址（省市区+街道门牌）
+              - text: 北京市海淀区中关村大街1号
+          - separator [ref=e54]:
+            - generic [ref=e55]: 收件方信息
+          - generic [ref=e56]:
+            - generic [ref=e57]: "* 收件人"
+            - textbox "* 收件人" [ref=e61]:
+              - /placeholder: 收件人姓名
+              - text: 李四
+          - generic [ref=e62]:
+            - generic [ref=e63]: "* 联系电话"
+            - textbox "* 联系电话" [ref=e67]:
+              - /placeholder: 收件人手机号
+              - text: "13900139000"
+          - generic [ref=e68]:
+            - generic [ref=e69]: "* 收件地址"
+            - textbox "* 收件地址" [ref=e73]:
+              - /placeholder: 详细地址
+              - text: 北京市朝阳区建国路88号
+          - separator [ref=e74]:
+            - generic [ref=e75]: 物品信息
+          - generic [ref=e76]:
+            - generic [ref=e78]:
+              - generic [ref=e79]: 物品类型
+              - generic [ref=e82] [cursor=pointer]:
+                - generic:
+                  - combobox "物品类型" [ref=e84]
+                  - generic [ref=e85]: 其他
+                - img [ref=e88]
+            - generic [ref=e91]:
+              - generic [ref=e92]: 重量(kg)
+              - generic [ref=e94]:
+                - button "减少数值" [ref=e95] [cursor=pointer]:
+                  - img [ref=e97]
+                - button "增加数值" [ref=e99] [cursor=pointer]:
+                  - img [ref=e101]
+                - spinbutton "重量(kg)" [ref=e105]: "1.0"
+          - generic [ref=e106]:
+            - generic [ref=e107]: 备注
+            - textbox "备注" [ref=e110]:
+              - /placeholder: 例如：易碎品，轻拿轻放
+      - generic [ref=e112]:
+        - generic [ref=e113]: 费用预估
+        - generic [ref=e114]:
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - generic [ref=e117]: 配送距离
+              - generic [ref=e118]: 16.09 km
+            - generic [ref=e119]:
+              - generic [ref=e120]: 物品重量
+              - generic [ref=e121]: 1 kg
+            - separator [ref=e122]
+            - generic [ref=e123]:
+              - generic [ref=e124]: 预估运费
+              - generic [ref=e125]: ¥ 24.64
+          - button "重新预估" [ref=e126] [cursor=pointer]:
+            - generic [ref=e127]: 重新预估
+          - button "提交订单并支付" [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]: 提交订单并支付
+          - generic [ref=e130]:
+            - img [ref=e132]
+            - generic [ref=e134]: 基础运费8元，超5km每km加1.5元，超5kg每kg加2元

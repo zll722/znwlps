@@ -1,0 +1,58 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - img [ref=e7]
+      - generic [ref=e9]: 配送员工作台
+    - menubar [ref=e10]:
+      - menuitem "我的任务" [ref=e11] [cursor=pointer]
+      - menuitem "业绩统计" [active] [ref=e12] [cursor=pointer]
+      - menuitem "个人中心" [ref=e13] [cursor=pointer]
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - switch
+        - generic [ref=e17] [cursor=pointer]: 离线
+        - generic [ref=e21] [cursor=pointer]: 在线
+      - img [ref=e24] [cursor=pointer]
+      - button [ref=e29] [cursor=pointer]
+  - main [ref=e31]:
+    - generic [ref=e314]:
+      - generic [ref=e315]:
+        - generic [ref=e319]:
+          - img [ref=e321]
+          - generic [ref=e323]:
+            - generic [ref=e324]: "1"
+            - generic [ref=e325]: 累计完单
+        - generic [ref=e329]:
+          - img [ref=e331]
+          - generic [ref=e333]:
+            - generic [ref=e334]: "1"
+            - generic [ref=e335]: 今日完单
+        - generic [ref=e339]:
+          - img [ref=e341]
+          - generic [ref=e343]:
+            - generic [ref=e344]: "4.8"
+            - generic [ref=e345]: 综合评分
+        - generic [ref=e349]:
+          - img [ref=e351]
+          - generic [ref=e355]:
+            - generic [ref=e356]: ¥19.71
+            - generic [ref=e357]: 累计收益
+      - generic [ref=e358]:
+        - generic [ref=e360]:
+          - generic [ref=e361]: 综合评分
+          - generic [ref=e363]:
+            - slider "rating" [disabled] [ref=e364]:
+              - img [ref=e367]
+              - img [ref=e371]
+              - img [ref=e375]
+              - img [ref=e379]
+              - generic [ref=e382]:
+                - img [ref=e383]
+                - img [ref=e386]
+            - generic [ref=e388]: "4.8"
+            - generic [ref=e389]: 基于全部评价
+        - generic [ref=e391]:
+          - generic [ref=e392]: 最近评价
+          - generic [ref=e394]:
+            - img [ref=e396]
+            - paragraph [ref=e413]: 暂无评价

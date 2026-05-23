@@ -1,0 +1,184 @@
+[     684ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0
+[   40648ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0
+[   43834ms] [WARNING] [Vue warn]: Invalid prop: validation failed for prop "type". Expected one of ["primary", "success", "info", "warning", "danger"], got value "". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_1_column_4 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 144, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[   43834ms] [WARNING] [Vue warn]: Invalid prop: custom validator check failed for prop "type". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_1_column_4 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 144, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[  653890ms] [WARNING] [Vue warn]: Invalid prop: validation failed for prop "type". Expected one of ["primary", "success", "info", "warning", "danger"], got value "". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_2_column_9 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 280, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[  653891ms] [WARNING] [Vue warn]: Invalid prop: custom validator check failed for prop "type". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_2_column_9 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 280, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[  675874ms] [WARNING] [Vue warn]: Invalid prop: validation failed for prop "type". Expected one of ["primary", "success", "info", "warning", "danger"], got value "". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_3_column_14 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 423, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[  675875ms] [WARNING] [Vue warn]: Invalid prop: custom validator check failed for prop "type". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_3_column_14 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 423, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[  682295ms] [WARNING] [Vue warn]: Invalid prop: validation failed for prop "type". Expected one of ["primary", "success", "info", "warning", "danger"], got value "". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_4_column_19 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 566, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[  682296ms] [WARNING] [Vue warn]: Invalid prop: custom validator check failed for prop "type". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_4_column_19 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 566, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[  682384ms] [WARNING] [Vue warn]: Invalid prop: validation failed for prop "type". Expected one of ["primary", "success", "info", "warning", "danger"], got value "". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_4_column_19 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 566, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[  682396ms] [WARNING] [Vue warn]: Invalid prop: custom validator check failed for prop "type". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_4_column_19 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 566, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[  728080ms] [WARNING] [Vue warn]: Invalid prop: validation failed for prop "type". Expected one of ["primary", "success", "info", "warning", "danger"], got value "". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_1_column_4 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 71, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=0998e771:2224
+[  728081ms] [WARNING] [Vue warn]: Invalid prop: custom validator check failed for prop "type". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_1_column_4 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 71, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=0998e771:2224
+[  728132ms] [WARNING] [Vue warn]: Invalid prop: validation failed for prop "type". Expected one of ["primary", "success", "info", "warning", "danger"], got value "". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_1_column_4 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 71, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=0998e771:2224
+[  728133ms] [WARNING] [Vue warn]: Invalid prop: custom validator check failed for prop "type". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_1_column_4 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 71, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=0998e771:2224

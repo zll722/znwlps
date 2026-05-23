@@ -1,0 +1,30 @@
+[   74689ms] [WARNING] Invalid prop: validation failed for prop "type". Expected one of ["primary", "success", "info", "warning", "danger"], got value "". Proxy(Object) at <ElTag>
+at <TableTdWrapper>
+at <ElTableBody>
+at <ElScrollbar>
+at <ElTable>
+at <ElCard>
+at <OrderManage>
+at <RouterView>
+at <ElMain>
+at <ElContainer>
+at <ElContainer>
+at <AdminLayout>
+at <RouterView>
+at <ElConfigProvider>
+at <App> [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ http://localhost:5173/node_modules/.vite/deps/chunk-UDJKMKQV.js?v=e2a4161e:25247
+[   74689ms] [WARNING] Invalid prop: custom validator check failed for prop "type". Proxy(Object) at <ElTag>
+at <TableTdWrapper>
+at <ElTableBody>
+at <ElScrollbar>
+at <ElTable>
+at <ElCard>
+at <OrderManage>
+at <RouterView>
+at <ElMain>
+at <ElContainer>
+at <ElContainer>
+at <AdminLayout>
+at <RouterView>
+at <ElConfigProvider>
+at <App> [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ http://localhost:5173/node_modules/.vite/deps/chunk-UDJKMKQV.js?v=e2a4161e:25247

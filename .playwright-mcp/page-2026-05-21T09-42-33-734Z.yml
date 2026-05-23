@@ -1,0 +1,105 @@
+- generic [ref=e69]:
+  - complementary [ref=e70]:
+    - generic [ref=e71] [cursor=pointer]:
+      - img [ref=e73]
+      - generic [ref=e75]: 物流管理系统
+    - menubar [ref=e76]:
+      - menuitem "数据总览" [ref=e77] [cursor=pointer]:
+        - img [ref=e79]
+        - text: 数据总览
+      - menuitem "用户管理" [expanded] [ref=e81]:
+        - generic [ref=e82] [cursor=pointer]:
+          - img [ref=e84]
+          - generic [ref=e86]: 用户管理
+          - img [ref=e88]
+        - menu [ref=e462]:
+          - menuitem "普通用户" [active] [ref=e460] [cursor=pointer]
+          - menuitem "配送员" [ref=e461] [cursor=pointer]
+      - menuitem "订单管理" [ref=e90] [cursor=pointer]:
+        - img [ref=e92]
+        - text: 订单管理
+      - menuitem "智能派单" [ref=e94] [cursor=pointer]:
+        - img [ref=e96]
+        - text: 智能派单
+      - menuitem "仓储管理" [ref=e98]:
+        - generic [ref=e99] [cursor=pointer]:
+          - img [ref=e101]
+          - generic [ref=e105]: 仓储管理
+          - img [ref=e107]
+      - menuitem "车辆管理" [ref=e109] [cursor=pointer]:
+        - img [ref=e111]
+        - text: 车辆管理
+      - menuitem "异常管理" [ref=e113] [cursor=pointer]:
+        - img [ref=e115]
+        - text: 异常管理
+      - menuitem "统计报表" [ref=e117] [cursor=pointer]:
+        - img [ref=e119]
+        - text: 统计报表
+      - menuitem "系统配置" [ref=e121] [cursor=pointer]:
+        - img [ref=e123]
+        - text: 系统配置
+  - generic [ref=e125]:
+    - generic [ref=e126]:
+      - generic [ref=e127]:
+        - img [ref=e129] [cursor=pointer]
+        - navigation "面包屑" [ref=e131]:
+          - generic [ref=e132]:
+            - link "首页" [ref=e133]
+            - text: /
+          - link "普通用户" [ref=e463]
+      - generic [ref=e136]:
+        - img [ref=e139] [cursor=pointer]
+        - button "系统管理员" [ref=e144] [cursor=pointer]:
+          - generic [ref=e146]: 系统管理员
+    - main [ref=e147]:
+      - generic [ref=e464]:
+        - generic [ref=e466]:
+          - generic [ref=e467]: 普通用户管理
+          - generic [ref=e469]:
+            - img [ref=e472]
+            - textbox "搜索姓名/手机号" [ref=e474]
+        - generic [ref=e476]:
+          - generic [ref=e478]:
+            - table [ref=e480]:
+              - rowgroup [ref=e488]:
+                - row "ID 手机号 姓名 注册时间 状态 操作" [ref=e489]:
+                  - columnheader "ID" [ref=e490]:
+                    - generic [ref=e491]: ID
+                  - columnheader "手机号" [ref=e492]:
+                    - generic [ref=e493]: 手机号
+                  - columnheader "姓名" [ref=e494]:
+                    - generic [ref=e495]: 姓名
+                  - columnheader "注册时间" [ref=e496]:
+                    - generic [ref=e497]: 注册时间
+                  - columnheader "状态" [ref=e498]:
+                    - generic [ref=e499]: 状态
+                  - columnheader "操作" [ref=e500]:
+                    - generic [ref=e501]: 操作
+            - table [ref=e506]:
+              - rowgroup [ref=e514]:
+                - row "2 user1 张三 2026-05-21 16:19 正常 禁用" [ref=e515]:
+                  - cell "2" [ref=e516]:
+                    - generic [ref=e517]: "2"
+                  - cell "user1" [ref=e518]:
+                    - generic [ref=e519]: user1
+                  - cell "张三" [ref=e520]:
+                    - generic [ref=e521]: 张三
+                  - cell "2026-05-21 16:19" [ref=e522]:
+                    - generic [ref=e523]: 2026-05-21 16:19
+                  - cell "正常" [ref=e524]:
+                    - generic [ref=e525]:
+                      - generic:
+                        - generic: 正常
+                  - cell "禁用" [ref=e526]:
+                    - button "禁用" [ref=e528] [cursor=pointer]:
+                      - generic [ref=e529]: 禁用
+          - generic [ref=e530]:
+            - generic [ref=e531]: 共 1 条
+            - button "上一页" [disabled] [ref=e532]:
+              - generic:
+                - img
+            - list [ref=e533]:
+              - listitem "第 1 页" [ref=e534]: "1"
+            - button "下一页" [disabled] [ref=e535]:
+              - generic:
+                - img

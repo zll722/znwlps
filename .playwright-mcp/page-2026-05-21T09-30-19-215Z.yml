@@ -1,0 +1,42 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e7]
+        - generic [ref=e9]: 配送员工作台
+      - menubar [ref=e10]:
+        - menuitem "我的任务" [ref=e11] [cursor=pointer]
+        - menuitem "业绩统计" [ref=e12] [cursor=pointer]
+        - menuitem "个人中心" [ref=e13] [cursor=pointer]
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - switch
+          - generic [ref=e17] [cursor=pointer]: 离线
+          - generic [ref=e21] [cursor=pointer]: 在线
+        - img [ref=e24] [cursor=pointer]
+        - button [ref=e29] [cursor=pointer]
+    - main [ref=e31]:
+      - generic [ref=e87]:
+        - generic [ref=e88]:
+          - tablist [ref=e92]:
+            - tab "待接单" [selected] [ref=e94]
+            - tab "配送中" [ref=e95]
+            - tab "已完成" [ref=e96]
+          - generic:
+            - tabpanel "待接单"
+        - generic [ref=e97]:
+          - img [ref=e99]
+          - paragraph [ref=e116]: 暂无任务
+        - generic [ref=e117]:
+          - generic [ref=e118]: 共 0 条
+          - button "上一页" [disabled] [ref=e119]:
+            - generic:
+              - img
+          - list [ref=e120]:
+            - listitem "第 1 页" [ref=e121]: "1"
+          - button "下一页" [disabled] [ref=e122]:
+            - generic:
+              - img
+  - alert [ref=e123]:
+    - img [ref=e125]
+    - paragraph [ref=e127]: 异常上报成功，管理员将尽快处理

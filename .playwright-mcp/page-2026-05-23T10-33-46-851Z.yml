@@ -1,0 +1,137 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+      - generic [ref=e9]: 快速物流
+    - menubar [ref=e10]:
+      - menuitem "首页" [ref=e11] [cursor=pointer]
+      - menuitem "寄件" [ref=e12] [cursor=pointer]
+      - menuitem "我的订单" [ref=e13] [cursor=pointer]
+      - menuitem "地址管理" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - img [ref=e18] [cursor=pointer]
+      - button "张三" [ref=e23] [cursor=pointer]:
+        - generic [ref=e25]: 张三
+  - main [ref=e26]:
+    - generic [ref=e28]:
+      - generic [ref=e30]:
+        - generic [ref=e31]: 我的订单
+        - radiogroup "radio-group" [ref=e32]:
+          - generic [ref=e33]:
+            - radio "全部" [checked] [ref=e34]
+            - generic [ref=e35] [cursor=pointer]: 全部
+          - generic [ref=e36]:
+            - radio "待支付" [ref=e37]
+            - generic [ref=e38] [cursor=pointer]: 待支付
+          - generic [ref=e39]:
+            - radio "待接单" [ref=e40]
+            - generic [ref=e41] [cursor=pointer]: 待接单
+          - generic [ref=e42]:
+            - radio "配送中" [ref=e43]
+            - generic [ref=e44] [cursor=pointer]: 配送中
+          - generic [ref=e45]:
+            - radio "待签收" [ref=e46]
+            - generic [ref=e47] [cursor=pointer]: 待签收
+          - generic [ref=e48]:
+            - radio "已完成" [ref=e49]
+            - generic [ref=e50] [cursor=pointer]: 已完成
+          - generic [ref=e51]:
+            - radio "已取消" [ref=e52]
+            - generic [ref=e53] [cursor=pointer]: 已取消
+      - generic [ref=e54]:
+        - generic [ref=e55] [cursor=pointer]:
+          - generic [ref=e56]:
+            - generic [ref=e57]: LG20260523140030021
+            - generic:
+              - generic: 待接单
+          - generic [ref=e58]:
+            - generic [ref=e59]:
+              - img [ref=e61]
+              - generic [ref=e64]: 北京市海淀区中关村南大街5号
+            - generic [ref=e65]: ↓
+            - generic [ref=e66]:
+              - img [ref=e68]
+              - generic [ref=e71]: 北京市丰台区南四环西路128号
+          - generic [ref=e72]:
+            - generic [ref=e73]: ¥26.9
+            - generic [ref=e74]: 05-23 14:00
+            - button "取消" [ref=e76]:
+              - generic [ref=e77]: 取消
+        - generic [ref=e78] [cursor=pointer]:
+          - generic [ref=e79]:
+            - generic [ref=e80]: LG20260523115500016
+            - generic:
+              - generic: 已接单
+          - generic [ref=e81]:
+            - generic [ref=e82]:
+              - img [ref=e84]
+              - generic [ref=e87]: 北京市海淀区上地信息路2号
+            - generic [ref=e88]: ↓
+            - generic [ref=e89]:
+              - img [ref=e91]
+              - generic [ref=e94]: 北京市石景山区石景山路68号
+          - generic [ref=e95]:
+            - generic [ref=e96]: ¥30.2
+            - generic [ref=e97]: 05-23 11:55
+        - generic [ref=e98] [cursor=pointer]:
+          - generic [ref=e99]:
+            - generic [ref=e100]: LG20260523082501011
+            - generic:
+              - generic: 配送中
+          - generic [ref=e101]:
+            - generic [ref=e102]:
+              - img [ref=e104]
+              - generic [ref=e107]: 北京市海淀区五道口华清嘉园
+            - generic [ref=e108]: ↓
+            - generic [ref=e109]:
+              - img [ref=e111]
+              - generic [ref=e114]: 北京市东城区王府井大街88号
+          - generic [ref=e115]:
+            - generic [ref=e116]: ¥23.3
+            - generic [ref=e117]: 05-23 08:25
+        - generic [ref=e118] [cursor=pointer]:
+          - generic [ref=e119]:
+            - generic [ref=e120]: LG20260512141500006
+            - generic:
+              - generic: 已签收
+          - generic [ref=e121]:
+            - generic [ref=e122]:
+              - img [ref=e124]
+              - generic [ref=e127]: 北京市朝阳区望京西路48号
+            - generic [ref=e128]: ↓
+            - generic [ref=e129]:
+              - img [ref=e131]
+              - generic [ref=e134]: 北京市丰台区南四环西路128号
+          - generic [ref=e135]:
+            - generic [ref=e136]: ¥29.75
+            - generic [ref=e137]: 05-12 14:15
+            - button "评价" [ref=e139]:
+              - generic [ref=e140]: 评价
+        - generic [ref=e141] [cursor=pointer]:
+          - generic [ref=e142]:
+            - generic [ref=e143]: LG20260428091523001
+            - generic:
+              - generic: 已签收
+          - generic [ref=e144]:
+            - generic [ref=e145]:
+              - img [ref=e147]
+              - generic [ref=e150]: 北京市海淀区中关村南大街5号
+            - generic [ref=e151]: ↓
+            - generic [ref=e152]:
+              - img [ref=e154]
+              - generic [ref=e157]: 北京市海淀区北四环西路68号
+          - generic [ref=e158]:
+            - generic [ref=e159]: ¥14.8
+            - generic [ref=e160]: 04-28 09:15
+            - button "评价" [ref=e162]:
+              - generic [ref=e163]: 评价
+        - generic [ref=e164]:
+          - generic [ref=e165]: 共 5 条
+          - button "上一页" [disabled] [ref=e166]:
+            - generic:
+              - img
+          - list [ref=e167]:
+            - listitem "第 1 页" [ref=e168]: "1"
+          - button "下一页" [disabled] [ref=e169]:
+            - generic:
+              - img

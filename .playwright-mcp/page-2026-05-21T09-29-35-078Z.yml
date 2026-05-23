@@ -1,0 +1,65 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e7]
+        - generic [ref=e9]: 配送员工作台
+      - menubar [ref=e10]:
+        - menuitem "我的任务" [ref=e11] [cursor=pointer]
+        - menuitem "业绩统计" [ref=e12] [cursor=pointer]
+        - menuitem "个人中心" [ref=e13] [cursor=pointer]
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - switch
+          - generic [ref=e17] [cursor=pointer]: 离线
+          - generic [ref=e21] [cursor=pointer]: 在线
+        - img [ref=e24] [cursor=pointer]
+        - button [ref=e29] [cursor=pointer]
+    - main [ref=e31]:
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - tablist [ref=e37]:
+            - tab "待接单" [ref=e39]
+            - tab "配送中" [selected] [ref=e40]
+            - tab "已完成" [ref=e41]
+          - generic:
+            - tabpanel "配送中"
+        - generic [ref=e48]:
+          - generic [ref=e50]: LD1779354457869844
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - img [ref=e54]
+              - generic [ref=e57]:
+                - generic [ref=e58]: 取件地址
+                - generic [ref=e59]: 北京市海淀区中关村大街1号
+                - generic [ref=e60]: 张三 13800138000
+            - generic [ref=e62]:
+              - img [ref=e64]
+              - generic [ref=e67]:
+                - generic [ref=e68]: 收件地址
+                - generic [ref=e69]: 北京市朝阳区建国路88号
+                - generic [ref=e70]: 李四 13900139000
+          - generic [ref=e71]:
+            - generic [ref=e72]: 16.09km
+            - generic [ref=e73]: 其他
+            - generic [ref=e74]: ¥24.64
+          - generic [ref=e75]:
+            - button "确认送达" [ref=e90] [cursor=pointer]:
+              - generic [ref=e91]: 确认送达
+            - button "详情/导航" [ref=e78] [cursor=pointer]:
+              - generic [ref=e79]: 详情/导航
+            - button "上报异常" [ref=e80] [cursor=pointer]:
+              - generic [ref=e81]: 上报异常
+        - generic [ref=e42]:
+          - generic [ref=e43]: 共 1 条
+          - button "上一页" [disabled] [ref=e44]:
+            - generic:
+              - img
+          - list [ref=e45]:
+            - listitem "第 1 页" [ref=e46]: "1"
+          - button "下一页" [disabled] [ref=e47]:
+            - generic:
+              - img
+  - alert [ref=e92]:
+    - img [ref=e94]
+    - paragraph [ref=e96]: 已开始配送

@@ -1,0 +1,134 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e88]:
+    - complementary [ref=e89]:
+      - generic [ref=e90] [cursor=pointer]:
+        - img [ref=e92]
+        - generic [ref=e94]: 物流管理系统
+      - menubar [ref=e95]:
+        - menuitem "数据总览" [ref=e96] [cursor=pointer]:
+          - img [ref=e98]
+          - text: 数据总览
+        - menuitem "用户管理" [ref=e100]:
+          - generic [ref=e101] [cursor=pointer]:
+            - img [ref=e103]
+            - generic [ref=e105]: 用户管理
+            - img [ref=e107]
+        - menuitem "订单管理" [ref=e109] [cursor=pointer]:
+          - img [ref=e111]
+          - text: 订单管理
+        - menuitem "智能派单" [ref=e113] [cursor=pointer]:
+          - img [ref=e115]
+          - text: 智能派单
+        - menuitem "仓储管理" [ref=e117]:
+          - generic [ref=e118] [cursor=pointer]:
+            - img [ref=e120]
+            - generic [ref=e124]: 仓储管理
+            - img [ref=e126]
+        - menuitem "车辆管理" [ref=e128] [cursor=pointer]:
+          - img [ref=e130]
+          - text: 车辆管理
+        - menuitem "异常管理" [ref=e132] [cursor=pointer]:
+          - img [ref=e134]
+          - text: 异常管理
+        - menuitem "统计报表" [ref=e136] [cursor=pointer]:
+          - img [ref=e138]
+          - text: 统计报表
+        - menuitem "系统配置" [ref=e140] [cursor=pointer]:
+          - img [ref=e142]
+          - text: 系统配置
+    - generic [ref=e144]:
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - img [ref=e148] [cursor=pointer]
+          - navigation "面包屑" [ref=e150]:
+            - generic [ref=e151]:
+              - link "首页" [ref=e152]
+              - text: /
+            - link "数据总览" [ref=e154]
+        - generic [ref=e155]:
+          - img [ref=e158] [cursor=pointer]
+          - button "系统管理员" [ref=e163] [cursor=pointer]:
+            - generic [ref=e165]: 系统管理员
+      - main [ref=e166]:
+        - generic [ref=e167]:
+          - generic [ref=e168]:
+            - generic [ref=e172]:
+              - img [ref=e174]
+              - generic [ref=e176]:
+                - generic [ref=e177]: "14"
+                - generic [ref=e178]: 今日订单
+            - generic [ref=e182]:
+              - img [ref=e184]
+              - generic [ref=e186]:
+                - generic [ref=e187]: "1"
+                - generic [ref=e188]: 在线配送员
+            - generic [ref=e192]:
+              - img [ref=e194]
+              - generic [ref=e196]:
+                - generic [ref=e197]: "0"
+                - generic [ref=e198]: 异常订单
+            - generic [ref=e202]:
+              - img [ref=e204]
+              - generic [ref=e206]:
+                - generic [ref=e207]: 66.7%
+                - generic [ref=e208]: 完成率
+          - generic [ref=e209]:
+            - generic [ref=e213]:
+              - generic [ref=e214]: 近7天订单趋势
+              - radiogroup "radio-group" [ref=e215]:
+                - generic [ref=e216]:
+                  - radio "7天" [checked] [ref=e217]
+                  - generic [ref=e218] [cursor=pointer]: 7天
+                - generic [ref=e219]:
+                  - radio "30天" [ref=e220]
+                  - generic [ref=e221] [cursor=pointer]: 30天
+            - generic [ref=e228]: 订单状态分布
+          - generic [ref=e233]:
+            - generic [ref=e235]:
+              - generic [ref=e236]: 配送员业绩排行
+              - generic [ref=e239]:
+                - table [ref=e241]:
+                  - rowgroup [ref=e248]:
+                    - row "排名 姓名 完单数 评分 状态" [ref=e249]:
+                      - columnheader "排名" [ref=e250]:
+                        - generic [ref=e251]: 排名
+                      - columnheader "姓名" [ref=e252]:
+                        - generic [ref=e253]: 姓名
+                      - columnheader "完单数" [ref=e254]:
+                        - generic [ref=e255]: 完单数
+                      - columnheader "评分" [ref=e256]:
+                        - generic [ref=e257]: 评分
+                      - columnheader "状态" [ref=e258]:
+                        - generic [ref=e259]: 状态
+                - table [ref=e264]:
+                  - rowgroup [ref=e271]:
+                    - row "1 李四 8 4.67 在线" [ref=e272]:
+                      - cell "1" [ref=e273]:
+                        - generic [ref=e275]: "1"
+                      - cell "李四" [ref=e276]:
+                        - generic [ref=e277]: 李四
+                      - cell "8" [ref=e278]:
+                        - generic [ref=e279]: "8"
+                      - cell "4.67" [ref=e280]:
+                        - slider "rating" [disabled] [ref=e282]:
+                          - img [ref=e285]
+                          - img [ref=e289]
+                          - img [ref=e293]
+                          - img [ref=e297]
+                          - generic [ref=e300]:
+                            - img [ref=e301]
+                            - img [ref=e304]
+                      - cell "在线" [ref=e306]:
+                        - generic [ref=e309]: 在线
+            - generic [ref=e311]:
+              - generic [ref=e314]: AI 订单预测
+              - generic [ref=e316]:
+                - img [ref=e318]
+                - paragraph [ref=e320]: 基于历史订单数据，AI 预测明日各时段订单量
+                - button "获取AI预测报告" [ref=e321] [cursor=pointer]:
+                  - generic [ref=e322]:
+                    - img [ref=e324]
+                    - text: 获取AI预测报告
+  - alert [ref=e326]:
+    - img [ref=e328]
+    - paragraph [ref=e330]: 登录成功！

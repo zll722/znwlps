@@ -1,0 +1,99 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+      - generic [ref=e9]: 快速物流
+    - menubar [ref=e10]:
+      - menuitem "首页" [ref=e11] [cursor=pointer]
+      - menuitem "寄件" [ref=e12] [cursor=pointer]
+      - menuitem "我的订单" [ref=e13] [cursor=pointer]
+      - menuitem "地址管理" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - img [ref=e18] [cursor=pointer]
+      - button "张三" [ref=e23] [cursor=pointer]:
+        - generic [ref=e25]: 张三
+  - main [ref=e26]:
+    - generic [ref=e28]:
+      - generic [ref=e30]:
+        - generic [ref=e32]:
+          - generic [ref=e33]: 订单详情
+          - generic [ref=e35]: 配送中
+        - generic [ref=e36]:
+          - table [ref=e39]:
+            - rowgroup [ref=e40]:
+              - row "订单号 LG20260523082501011" [ref=e41]:
+                - cell "订单号" [ref=e42]
+                - cell "LG20260523082501011" [ref=e43]
+              - row "寄件人 张三 / 13811111111 收件人 王芳 / 13844444444" [ref=e44]:
+                - cell "寄件人" [ref=e45]
+                - cell "张三 / 13811111111" [ref=e46]
+                - cell "收件人" [ref=e47]
+                - cell "王芳 / 13844444444" [ref=e48]
+              - row "寄件地址 北京市海淀区五道口华清嘉园" [ref=e49]:
+                - cell "寄件地址" [ref=e50]
+                - cell "北京市海淀区五道口华清嘉园" [ref=e51]
+              - row "收件地址 北京市东城区王府井大街88号" [ref=e52]:
+                - cell "收件地址" [ref=e53]
+                - cell "北京市东城区王府井大街88号" [ref=e54]
+              - row "物品类型 电子产品 重量 1.5 kg" [ref=e55]:
+                - cell "物品类型" [ref=e56]
+                - cell "电子产品" [ref=e57]
+                - cell "重量" [ref=e58]
+                - cell "1.5 kg" [ref=e59]
+              - row "距离 10.2 km 运费 ¥23.3" [ref=e60]:
+                - cell "距离" [ref=e61]
+                - cell "10.2 km" [ref=e62]
+                - cell "运费" [ref=e63]
+                - cell "¥23.3" [ref=e64]
+              - row "下单时间 2026-05-23 08:25 预计送达 2026-05-23 11:00" [ref=e65]:
+                - cell "下单时间" [ref=e66]
+                - cell "2026-05-23 08:25" [ref=e67]
+                - cell "预计送达" [ref=e68]
+                - cell "2026-05-23 11:00" [ref=e69]
+              - row "中转仓库 北京海淀中心仓" [ref=e70]:
+                - cell "中转仓库" [ref=e71]
+                - cell "北京海淀中心仓" [ref=e72]:
+                  - generic [ref=e74]: 北京海淀中心仓
+          - generic [ref=e75]:
+            - separator [ref=e76]:
+              - generic [ref=e77]: 配送员信息
+            - generic [ref=e80]:
+              - generic [ref=e81]: 李四
+              - generic [ref=e82]: "13822222222"
+      - generic [ref=e83]:
+        - generic [ref=e84]:
+          - generic [ref=e85]: 物流轨迹
+          - list [ref=e87]:
+            - listitem [ref=e88]:
+              - generic [ref=e91]:
+                - generic [ref=e92]: 2026-05-23 09:00
+                - generic [ref=e94]: 已取件，开始配送
+            - listitem [ref=e95]:
+              - generic [ref=e98]:
+                - generic [ref=e99]: 2026-05-23 09:12
+                - generic [ref=e101]: 经过 (40.0001, 116.342)
+            - listitem [ref=e102]:
+              - generic [ref=e105]:
+                - generic [ref=e106]: 2026-05-23 09:25
+                - generic [ref=e108]: 经过 (39.9962, 116.3503)
+            - listitem [ref=e109]:
+              - generic [ref=e112]:
+                - generic [ref=e113]: 2026-05-23 09:40
+                - generic [ref=e115]: 经过 (39.987, 116.364)
+            - listitem [ref=e116]:
+              - generic [ref=e118]:
+                - generic [ref=e119]: 2026-05-23 09:55
+                - generic [ref=e121]: 经过 (39.972, 116.3825)
+        - generic [ref=e122]:
+          - generic [ref=e123]: 配送地图
+          - generic [ref=e125]:
+            - iframe [ref=e126]:
+              
+            - generic [ref=e128]:
+              - generic:
+                - generic "寄件地" [ref=e130]:
+                  - img [ref=e132]
+                - generic "收件地" [ref=e133]:
+                  - img [ref=e135]
+            - generic:
+              - img

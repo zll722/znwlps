@@ -1,0 +1,88 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+      - generic [ref=e9]: 物流管理系统
+    - menubar [ref=e10]:
+      - menuitem "数据总览" [ref=e11] [cursor=pointer]:
+        - img [ref=e13]
+        - text: 数据总览
+      - menuitem "用户管理" [ref=e15]:
+        - generic [ref=e16] [cursor=pointer]:
+          - img [ref=e18]
+          - generic [ref=e20]: 用户管理
+          - img [ref=e22]
+      - menuitem "订单管理" [ref=e24] [cursor=pointer]:
+        - img [ref=e26]
+        - text: 订单管理
+      - menuitem "智能派单" [ref=e28] [cursor=pointer]:
+        - img [ref=e30]
+        - text: 智能派单
+      - menuitem "仓储管理" [ref=e32]:
+        - generic [ref=e33] [cursor=pointer]:
+          - img [ref=e35]
+          - generic [ref=e39]: 仓储管理
+          - img [ref=e41]
+      - menuitem "车辆管理" [ref=e43] [cursor=pointer]:
+        - img [ref=e45]
+        - text: 车辆管理
+      - menuitem "异常管理" [ref=e47] [cursor=pointer]:
+        - img [ref=e49]
+        - text: 异常管理
+      - menuitem "统计报表" [ref=e51] [cursor=pointer]:
+        - img [ref=e53]
+        - text: 统计报表
+      - menuitem "系统配置" [ref=e55] [cursor=pointer]:
+        - img [ref=e57]
+        - text: 系统配置
+  - generic [ref=e59]:
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - img [ref=e63] [cursor=pointer]
+        - navigation "面包屑" [ref=e65]:
+          - generic [ref=e66]:
+            - link "首页" [ref=e67]
+            - text: /
+          - link "统计报表" [ref=e69]
+      - generic [ref=e70]:
+        - img [ref=e73] [cursor=pointer]
+        - button "系统管理员" [ref=e78] [cursor=pointer]:
+          - generic [ref=e80]: 系统管理员
+    - main [ref=e81]:
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - generic [ref=e87]:
+            - generic [ref=e88]: 订单量统计
+            - radiogroup "radio-group" [ref=e89]:
+              - generic [ref=e90]:
+                - radio "7天" [checked] [ref=e91]
+                - generic [ref=e92] [cursor=pointer]: 7天
+              - generic [ref=e93]:
+                - radio "30天" [ref=e94]
+                - generic [ref=e95] [cursor=pointer]: 30天
+          - generic [ref=e101]:
+            - generic [ref=e102]: 营收统计
+            - generic [ref=e104]:
+              - generic [ref=e105]:
+                - generic [ref=e106]: ¥19983.86
+                - generic [ref=e107]: 总营收
+              - separator [ref=e108]
+              - generic [ref=e109]:
+                - generic [ref=e110]: "13"
+                - generic [ref=e111]: 付款订单
+              - separator [ref=e112]
+              - generic [ref=e113]:
+                - generic [ref=e114]: ¥1537.22
+                - generic [ref=e115]: 平均单价
+        - generic [ref=e116]:
+          - generic [ref=e119]: 各时段订单分布
+          - generic [ref=e125]:
+            - generic [ref=e127]:
+              - generic [ref=e128]: 配送员实时位置热力图
+              - button "刷新" [ref=e129] [cursor=pointer]:
+                - generic [ref=e130]: 刷新
+            - generic [ref=e133]:
+              - iframe [ref=e134]:
+                
+              - generic:
+                - img

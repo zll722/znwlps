@@ -1,0 +1,122 @@
+- generic [ref=e69]:
+  - complementary [ref=e70]:
+    - generic [ref=e71] [cursor=pointer]:
+      - img [ref=e73]
+      - generic [ref=e75]: 物流管理系统
+    - menubar [ref=e76]:
+      - menuitem "数据总览" [ref=e77] [cursor=pointer]:
+        - img [ref=e79]
+        - text: 数据总览
+      - menuitem "用户管理" [expanded] [ref=e81]:
+        - generic [ref=e82] [cursor=pointer]:
+          - img [ref=e84]
+          - generic [ref=e86]: 用户管理
+          - img [ref=e88]
+        - menu:
+          - menuitem "普通用户" [ref=e460] [cursor=pointer]
+          - menuitem "配送员" [ref=e461] [cursor=pointer]
+      - menuitem "订单管理" [ref=e90] [cursor=pointer]:
+        - img [ref=e92]
+        - text: 订单管理
+      - menuitem "智能派单" [ref=e94] [cursor=pointer]:
+        - img [ref=e96]
+        - text: 智能派单
+      - menuitem "仓储管理" [ref=e98]:
+        - generic [ref=e99] [cursor=pointer]:
+          - img [ref=e101]
+          - generic [ref=e105]: 仓储管理
+          - img [ref=e107]
+      - menuitem "车辆管理" [ref=e109] [cursor=pointer]:
+        - img [ref=e111]
+        - text: 车辆管理
+      - menuitem "异常管理" [ref=e113] [cursor=pointer]:
+        - img [ref=e115]
+        - text: 异常管理
+      - menuitem "统计报表" [ref=e117] [cursor=pointer]:
+        - img [ref=e119]
+        - text: 统计报表
+      - menuitem "系统配置" [ref=e121] [cursor=pointer]:
+        - img [ref=e123]
+        - text: 系统配置
+  - generic [ref=e125]:
+    - generic [ref=e126]:
+      - generic [ref=e127]:
+        - img [ref=e129] [cursor=pointer]
+        - navigation "面包屑" [ref=e131]:
+          - generic [ref=e132]:
+            - link "首页" [ref=e133]
+            - text: /
+          - link "订单管理" [ref=e307]
+      - generic [ref=e136]:
+        - img [ref=e139] [cursor=pointer]
+        - button "系统管理员" [ref=e144] [cursor=pointer]:
+          - generic [ref=e146]: 系统管理员
+    - main [ref=e147]:
+      - generic [ref=e308]:
+        - generic [ref=e310]:
+          - generic [ref=e311]: 全平台订单管理
+          - generic [ref=e312]:
+            - generic [ref=e314] [cursor=pointer]:
+              - generic:
+                - combobox [ref=e316]
+                - generic [ref=e317]: 订单状态
+              - img [ref=e320]
+            - generic [ref=e323]:
+              - img [ref=e326]
+              - textbox "订单号/用户名" [ref=e328]
+            - button "查询" [ref=e330] [cursor=pointer]:
+              - generic [ref=e331]: 查询
+        - generic [ref=e332]:
+          - generic [ref=e334]:
+            - table [ref=e336]:
+              - rowgroup [ref=e347]:
+                - row "订单号 用户 寄件地址 收件地址 运费 配送员 状态 下单时间 操作" [ref=e348]:
+                  - columnheader "订单号" [ref=e349]:
+                    - generic [ref=e350]: 订单号
+                  - columnheader "用户" [ref=e351]:
+                    - generic [ref=e352]: 用户
+                  - columnheader "寄件地址" [ref=e353]:
+                    - generic [ref=e354]: 寄件地址
+                  - columnheader "收件地址" [ref=e355]:
+                    - generic [ref=e356]: 收件地址
+                  - columnheader "运费" [ref=e357]:
+                    - generic [ref=e358]: 运费
+                  - columnheader "配送员" [ref=e359]:
+                    - generic [ref=e360]: 配送员
+                  - columnheader "状态" [ref=e361]:
+                    - generic [ref=e362]: 状态
+                  - columnheader "下单时间" [ref=e363]:
+                    - generic [ref=e364]: 下单时间
+                  - columnheader "操作" [ref=e365]:
+                    - generic [ref=e366]: 操作
+            - table [ref=e371]:
+              - rowgroup [ref=e382]:
+                - row "LD1779354457869844 张三 北京市海淀区中关村大街1号 北京市朝阳区建国路88号 ¥24.64 李四 2026-05-21 17:07 详情" [ref=e383]:
+                  - cell "LD1779354457869844" [ref=e384]:
+                    - generic [ref=e385]: LD1779354457869844
+                  - cell "张三" [ref=e386]:
+                    - generic [ref=e387]: 张三
+                  - cell "北京市海淀区中关村大街1号" [ref=e388]:
+                    - generic [ref=e389]: 北京市海淀区中关村大街1号
+                  - cell "北京市朝阳区建国路88号" [ref=e390]:
+                    - generic [ref=e391]: 北京市朝阳区建国路88号
+                  - cell "¥24.64" [ref=e392]:
+                    - generic [ref=e393]: ¥24.64
+                  - cell "李四" [ref=e394]:
+                    - generic [ref=e395]: 李四
+                  - cell [ref=e396]
+                  - cell "2026-05-21 17:07" [ref=e398]:
+                    - generic [ref=e399]: 2026-05-21 17:07
+                  - cell "详情" [ref=e400]:
+                    - button "详情" [ref=e402] [cursor=pointer]:
+                      - generic [ref=e403]: 详情
+          - generic [ref=e404]:
+            - generic [ref=e405]: 共 1 条
+            - button "上一页" [disabled] [ref=e406]:
+              - generic:
+                - img
+            - list [ref=e407]:
+              - listitem "第 1 页" [ref=e408]: "1"
+            - button "下一页" [disabled] [ref=e409]:
+              - generic:
+                - img

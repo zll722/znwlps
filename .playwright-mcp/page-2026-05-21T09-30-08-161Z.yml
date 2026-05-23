@@ -1,0 +1,53 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - img [ref=e7]
+        - generic [ref=e9]: 配送员工作台
+      - menubar [ref=e10]:
+        - menuitem "我的任务" [ref=e11] [cursor=pointer]
+        - menuitem "业绩统计" [ref=e12] [cursor=pointer]
+        - menuitem "个人中心" [ref=e13] [cursor=pointer]
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - switch
+          - generic [ref=e17] [cursor=pointer]: 离线
+          - generic [ref=e21] [cursor=pointer]: 在线
+        - img [ref=e24] [cursor=pointer]
+        - button [ref=e29] [cursor=pointer]
+    - main [ref=e31]:
+      - generic [ref=e32]:
+        - generic [ref=e33]: 异常上报
+        - generic [ref=e35]:
+          - generic [ref=e36]:
+            - generic [ref=e37]: 订单ID
+            - textbox "订单ID" [disabled] [ref=e41]: "1"
+          - generic [ref=e42]:
+            - generic [ref=e43]: 异常类型
+            - generic [ref=e46] [cursor=pointer]:
+              - generic:
+                - combobox "异常类型" [active] [ref=e48]
+                - generic [ref=e49]: 地址找不到
+              - img [ref=e52]
+          - generic [ref=e54]:
+            - generic [ref=e55]: 异常描述
+            - textbox "异常描述" [ref=e58]:
+              - /placeholder: 请详细描述异常情况
+          - group "上传图片" [ref=e59]:
+            - generic [ref=e60]: 上传图片
+            - list [ref=e63]:
+              - button [ref=e64] [cursor=pointer]:
+                - img [ref=e66]
+          - generic [ref=e69]:
+            - button "提交上报" [ref=e70] [cursor=pointer]:
+              - generic [ref=e71]: 提交上报
+            - button "取消" [ref=e72] [cursor=pointer]:
+              - generic [ref=e73]: 取消
+  - tooltip "地址找不到" [ref=e86]:
+    - listbox [ref=e78]:
+      - option "地址找不到" [selected] [ref=e79] [cursor=pointer]
+      - option "无人接收" [ref=e80] [cursor=pointer]
+      - option "物品损坏" [ref=e81] [cursor=pointer]
+      - option "拒绝签收" [ref=e82] [cursor=pointer]
+      - option "交通事故" [ref=e83] [cursor=pointer]
+      - option "其他异常" [ref=e84] [cursor=pointer]

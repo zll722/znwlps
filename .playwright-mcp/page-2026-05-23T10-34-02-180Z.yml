@@ -1,0 +1,99 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+      - generic [ref=e9]: 快速物流
+    - menubar [ref=e10]:
+      - menuitem "首页" [ref=e11] [cursor=pointer]
+      - menuitem "寄件" [ref=e12] [cursor=pointer]
+      - menuitem "我的订单" [ref=e13] [cursor=pointer]
+      - menuitem "地址管理" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - img [ref=e18] [cursor=pointer]
+      - button "张三" [ref=e23] [cursor=pointer]:
+        - generic [ref=e25]: 张三
+  - main [ref=e26]:
+    - generic [ref=e181]:
+      - generic [ref=e183]:
+        - generic [ref=e185]:
+          - generic [ref=e186]: 订单详情
+          - generic [ref=e188]: 配送中
+        - generic [ref=e189]:
+          - table [ref=e192]:
+            - rowgroup [ref=e193]:
+              - row "订单号 LG20260523082501011" [ref=e194]:
+                - cell "订单号" [ref=e195]
+                - cell "LG20260523082501011" [ref=e196]
+              - row "寄件人 张三 / 13811111111 收件人 王芳 / 13844444444" [ref=e197]:
+                - cell "寄件人" [ref=e198]
+                - cell "张三 / 13811111111" [ref=e199]
+                - cell "收件人" [ref=e200]
+                - cell "王芳 / 13844444444" [ref=e201]
+              - row "寄件地址 北京市海淀区五道口华清嘉园" [ref=e202]:
+                - cell "寄件地址" [ref=e203]
+                - cell "北京市海淀区五道口华清嘉园" [ref=e204]
+              - row "收件地址 北京市东城区王府井大街88号" [ref=e205]:
+                - cell "收件地址" [ref=e206]
+                - cell "北京市东城区王府井大街88号" [ref=e207]
+              - row "物品类型 电子产品 重量 1.5 kg" [ref=e208]:
+                - cell "物品类型" [ref=e209]
+                - cell "电子产品" [ref=e210]
+                - cell "重量" [ref=e211]
+                - cell "1.5 kg" [ref=e212]
+              - row "距离 10.2 km 运费 ¥23.3" [ref=e213]:
+                - cell "距离" [ref=e214]
+                - cell "10.2 km" [ref=e215]
+                - cell "运费" [ref=e216]
+                - cell "¥23.3" [ref=e217]
+              - row "下单时间 2026-05-23 08:25 预计送达 2026-05-23 11:00" [ref=e218]:
+                - cell "下单时间" [ref=e219]
+                - cell "2026-05-23 08:25" [ref=e220]
+                - cell "预计送达" [ref=e221]
+                - cell "2026-05-23 11:00" [ref=e222]
+              - row "中转仓库 北京海淀中心仓" [ref=e223]:
+                - cell "中转仓库" [ref=e224]
+                - cell "北京海淀中心仓" [ref=e225]:
+                  - generic [ref=e227]: 北京海淀中心仓
+          - generic [ref=e228]:
+            - separator [ref=e229]:
+              - generic [ref=e230]: 配送员信息
+            - generic [ref=e233]:
+              - generic [ref=e234]: 李四
+              - generic [ref=e235]: "13822222222"
+      - generic [ref=e236]:
+        - generic [ref=e237]:
+          - generic [ref=e238]: 物流轨迹
+          - list [ref=e240]:
+            - listitem [ref=e241]:
+              - generic [ref=e244]:
+                - generic [ref=e245]: 2026-05-23 09:00
+                - generic [ref=e247]: 已取件，开始配送
+            - listitem [ref=e248]:
+              - generic [ref=e251]:
+                - generic [ref=e252]: 2026-05-23 09:12
+                - generic [ref=e254]: 经过 (40.0001, 116.342)
+            - listitem [ref=e255]:
+              - generic [ref=e258]:
+                - generic [ref=e259]: 2026-05-23 09:25
+                - generic [ref=e261]: 经过 (39.9962, 116.3503)
+            - listitem [ref=e262]:
+              - generic [ref=e265]:
+                - generic [ref=e266]: 2026-05-23 09:40
+                - generic [ref=e268]: 经过 (39.987, 116.364)
+            - listitem [ref=e269]:
+              - generic [ref=e271]:
+                - generic [ref=e272]: 2026-05-23 09:55
+                - generic [ref=e274]: 经过 (39.972, 116.3825)
+        - generic [ref=e275]:
+          - generic [ref=e276]: 配送地图
+          - generic [ref=e278]:
+            - iframe [ref=e279]:
+              
+            - generic [ref=e281]:
+              - generic:
+                - generic "寄件地" [ref=e283]:
+                  - img [ref=e285]
+                - generic "收件地" [ref=e286]:
+                  - img [ref=e288]
+            - generic:
+              - img

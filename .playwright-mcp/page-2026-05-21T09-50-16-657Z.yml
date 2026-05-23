@@ -1,0 +1,87 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+      - generic [ref=e9]: 物流管理系统
+    - menubar [ref=e10]:
+      - menuitem "数据总览" [ref=e11] [cursor=pointer]:
+        - img [ref=e13]
+        - text: 数据总览
+      - menuitem "用户管理" [ref=e15]:
+        - generic [ref=e16] [cursor=pointer]:
+          - img [ref=e18]
+          - generic [ref=e20]: 用户管理
+          - img [ref=e22]
+      - menuitem "订单管理" [ref=e24] [cursor=pointer]:
+        - img [ref=e26]
+        - text: 订单管理
+      - menuitem "智能派单" [ref=e28] [cursor=pointer]:
+        - img [ref=e30]
+        - text: 智能派单
+      - menuitem "仓储管理" [ref=e32]:
+        - generic [ref=e33] [cursor=pointer]:
+          - img [ref=e35]
+          - generic [ref=e39]: 仓储管理
+          - img [ref=e41]
+      - menuitem "车辆管理" [ref=e43] [cursor=pointer]:
+        - img [ref=e45]
+        - text: 车辆管理
+      - menuitem "异常管理" [ref=e47] [cursor=pointer]:
+        - img [ref=e49]
+        - text: 异常管理
+      - menuitem "统计报表" [ref=e51] [cursor=pointer]:
+        - img [ref=e53]
+        - text: 统计报表
+      - menuitem "系统配置" [active] [ref=e55] [cursor=pointer]:
+        - img [ref=e57]
+        - text: 系统配置
+  - generic [ref=e59]:
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - img [ref=e63] [cursor=pointer]
+        - navigation "面包屑" [ref=e65]:
+          - generic [ref=e66]:
+            - link "首页" [ref=e67]
+            - text: /
+          - link "系统配置" [ref=e279]
+      - generic [ref=e70]:
+        - img [ref=e73] [cursor=pointer]
+        - button "系统管理员" [ref=e78] [cursor=pointer]:
+          - generic [ref=e80]: 系统管理员
+    - main [ref=e81]:
+      - generic [ref=e280]:
+        - generic [ref=e282]:
+          - generic [ref=e283]: 发布系统公告
+          - generic [ref=e285]:
+            - generic [ref=e286]:
+              - generic [ref=e287]: 公告标题
+              - textbox "公告标题" [ref=e291]:
+                - /placeholder: 请输入公告标题
+            - generic [ref=e292]:
+              - generic [ref=e293]: 公告内容
+              - textbox "公告内容" [ref=e296]:
+                - /placeholder: 请输入公告内容
+            - button "发布公告（推送全体用户）" [ref=e299] [cursor=pointer]:
+              - generic [ref=e300]: 发布公告（推送全体用户）
+        - generic [ref=e302]:
+          - generic [ref=e303]: 系统信息
+          - table [ref=e307]:
+            - rowgroup [ref=e308]:
+              - row "系统名称 智能物流配送系统" [ref=e309]:
+                - cell "系统名称" [ref=e310]
+                - cell "智能物流配送系统" [ref=e311]
+              - row "版本 v1.0.0" [ref=e312]:
+                - cell "版本" [ref=e313]
+                - cell "v1.0.0" [ref=e314]
+              - row "技术栈 Vue3 + SpringBoot 3" [ref=e315]:
+                - cell "技术栈" [ref=e316]
+                - cell "Vue3 + SpringBoot 3" [ref=e317]
+              - row "AI能力 智谱清言 GLM-4-Flash" [ref=e318]:
+                - cell "AI能力" [ref=e319]
+                - cell "智谱清言 GLM-4-Flash" [ref=e320]
+              - row "地图服务 高德地图 API" [ref=e321]:
+                - cell "地图服务" [ref=e322]
+                - cell "高德地图 API" [ref=e323]
+              - row "数据库 MySQL 8.0" [ref=e324]:
+                - cell "数据库" [ref=e325]
+                - cell "MySQL 8.0" [ref=e326]

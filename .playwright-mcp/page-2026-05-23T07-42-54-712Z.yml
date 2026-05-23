@@ -1,0 +1,47 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - img [ref=e7]
+      - heading "智能物流配送系统" [level=1] [ref=e9]
+      - paragraph [ref=e10]: 高效 · 智能 · 可靠
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - img [ref=e14]
+        - generic [ref=e17]:
+          - generic [ref=e18]: 智能派单
+          - generic [ref=e19]: AI 驱动，自动匹配最优配送员
+      - generic [ref=e20]:
+        - img [ref=e22]
+        - generic [ref=e25]:
+          - generic [ref=e26]: 实时追踪
+          - generic [ref=e27]: 全程 GPS 定位，掌握包裹动态
+      - generic [ref=e28]:
+        - img [ref=e30]
+        - generic [ref=e32]:
+          - generic [ref=e33]: 数据分析
+          - generic [ref=e34]: 多维报表，运营效率一目了然
+  - generic [ref=e36]:
+    - generic [ref=e37]: 欢迎登录
+    - generic [ref=e38]: 请选择身份并输入账号信息
+    - generic [ref=e39]:
+      - generic [ref=e40] [cursor=pointer]:
+        - img [ref=e42]
+        - text: 普通用户
+      - generic [ref=e44] [cursor=pointer]:
+        - img [ref=e46]
+        - text: 配送员
+      - generic [ref=e48] [cursor=pointer]:
+        - img [ref=e50]
+        - text: 管理员
+    - generic [ref=e52]:
+      - generic [ref=e56]:
+        - img [ref=e59]
+        - textbox "请输入用户名" [ref=e61]
+      - generic [ref=e66]:
+        - img [ref=e69]
+        - textbox "请输入密码" [ref=e72]
+      - button "登 录" [ref=e73] [cursor=pointer]:
+        - generic [ref=e74]: 登 录
+      - generic [ref=e75]:
+        - text: 还没有账号？
+        - generic [ref=e77] [cursor=pointer]: 立即注册

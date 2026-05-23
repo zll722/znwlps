@@ -1,0 +1,36 @@
+[    1182ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5173/favicon.ico:0
+[    2274ms] [WARNING] [Vue Router warn]: uncaught error during route navigation: @ http://localhost:5173/node_modules/.vite/deps/vue-router.js?v=714404fa:51
+[    2274ms] [ERROR] ReferenceError: global is not defined
+    at node_modules/sockjs-client/lib/utils/browser-crypto.js (http://localhost:5173/node_modules/.vite/deps/sockjs-client.js?v=714404fa:9:5)
+    at __require (http://localhost:5173/node_modules/.vite/deps/chunk-G3PMV62Z.js?v=714404fa:8:50)
+    at node_modules/sockjs-client/lib/utils/random.js (http://localhost:5173/node_modules/.vite/deps/sockjs-client.js?v=714404fa:31:18)
+    at __require (http://localhost:5173/node_modules/.vite/deps/chunk-G3PMV62Z.js?v=714404fa:8:50)
+    at node_modules/sockjs-client/lib/utils/event.js (http://localhost:5173/node_modules/.vite/deps/sockjs-client.js?v=714404fa:59:18)
+    at __require (http://localhost:5173/node_modules/.vite/deps/chunk-G3PMV62Z.js?v=714404fa:8:50)
+    at node_modules/sockjs-client/lib/transport/websocket.js (http://localhost:5173/node_modules/.vite/deps/sockjs-client.js?v=714404fa:1062:17)
+    at __require (http://localhost:5173/node_modules/.vite/deps/chunk-G3PMV62Z.js?v=714404fa:8:50)
+    at node_modules/sockjs-client/lib/transport-list.js (http://localhost:5173/node_modules/.vite/deps/sockjs-client.js?v=714404fa:2631:7)
+    at __require (http://localhost:5173/node_modules/.vite/deps/chunk-G3PMV62Z.js?v=714404fa:8:50) @ http://localhost:5173/node_modules/.vite/deps/vue-router.js?v=714404fa:2107
+[    2274ms] [WARNING] [Vue Router warn]: Unexpected error when starting the router: ReferenceError: global is not defined
+    at node_modules/sockjs-client/lib/utils/browser-crypto.js (http://localhost:5173/node_modules/.vite/deps/sockjs-client.js?v=714404fa:9:5)
+    at __require (http://localhost:5173/node_modules/.vite/deps/chunk-G3PMV62Z.js?v=714404fa:8:50)
+    at node_modules/sockjs-client/lib/utils/random.js (http://localhost:5173/node_modules/.vite/deps/sockjs-client.js?v=714404fa:31:18)
+    at __require (http://localhost:5173/node_modules/.vite/deps/chunk-G3PMV62Z.js?v=714404fa:8:50)
+    at node_modules/sockjs-client/lib/utils/event.js (http://localhost:5173/node_modules/.vite/deps/sockjs-client.js?v=714404fa:59:18)
+    at __require (http://localhost:5173/node_modules/.vite/deps/chunk-G3PMV62Z.js?v=714404fa:8:50)
+    at node_modules/sockjs-client/lib/transport/websocket.js (http://localhost:5173/node_modules/.vite/deps/sockjs-client.js?v=714404fa:1062:17)
+    at __require (http://localhost:5173/node_modules/.vite/deps/chunk-G3PMV62Z.js?v=714404fa:8:50)
+    at node_modules/sockjs-client/lib/transport-list.js (http://localhost:5173/node_modules/.vite/deps/sockjs-client.js?v=714404fa:2631:7)
+    at __require (http://localhost:5173/node_modules/.vite/deps/chunk-G3PMV62Z.js?v=714404fa:8:50) @ http://localhost:5173/node_modules/.vite/deps/vue-router.js?v=714404fa:51
+[   59446ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:559
+[  194017ms] [WARNING] [Vue warn]: Unhandled error during execution of component event handler 
+  at <ElButton type="primary" loading=false class="login-btn"  ... > 
+  at <ElForm ref="formRef" model= {username: admin, password: admin123} rules= {username: Array(1), password: Array(1)}  ... > 
+  at <Login onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=714404fa:2224
+[  194018ms] Error: 系统内部错误，请联系管理员
+    at service.interceptors.response.use.status (http://localhost:5173/src/utils/request.ts:26:27)
+    at async Axios.request (http://localhost:5173/node_modules/.vite/deps/axios.js?v=714404fa:2666:14)
+    at async handleLogin (http://localhost:5173/src/views/auth/Login.vue:40:22)

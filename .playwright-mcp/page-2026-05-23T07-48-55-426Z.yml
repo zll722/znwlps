@@ -1,0 +1,135 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e83]:
+    - banner [ref=e84]:
+      - generic [ref=e85] [cursor=pointer]:
+        - img [ref=e87]
+        - generic [ref=e89]: 快速物流
+      - menubar [ref=e90]:
+        - menuitem "首页" [ref=e91] [cursor=pointer]
+        - menuitem "寄件" [ref=e92] [cursor=pointer]
+        - menuitem "我的订单" [ref=e93] [cursor=pointer]
+        - menuitem "地址管理" [ref=e94] [cursor=pointer]
+      - generic [ref=e95]:
+        - img [ref=e98] [cursor=pointer]
+        - button "张三" [ref=e103] [cursor=pointer]:
+          - generic [ref=e105]: 张三
+    - main [ref=e106]:
+      - generic [ref=e107]:
+        - generic [ref=e108]:
+          - generic [ref=e109]:
+            - generic [ref=e110]: 你好，张三
+            - generic [ref=e111]: 欢迎使用智能物流配送系统，快速寄件，安心等待。
+            - button "立即寄件" [ref=e112] [cursor=pointer]:
+              - generic [ref=e113]:
+                - img [ref=e115]
+                - text: 立即寄件
+          - generic [ref=e117]:
+            - generic [ref=e118]:
+              - generic [ref=e119]: "2"
+              - generic [ref=e120]: 进行中
+            - generic [ref=e121]:
+              - generic [ref=e122]: "2"
+              - generic [ref=e123]: 已完成
+            - generic [ref=e124]:
+              - generic [ref=e125]: "0"
+              - generic [ref=e126]: 已取消
+        - generic [ref=e127]:
+          - generic [ref=e129] [cursor=pointer]:
+            - img [ref=e131]
+            - generic [ref=e133]: 立即寄件
+            - generic [ref=e134]: 快速下单发货
+          - generic [ref=e136] [cursor=pointer]:
+            - img [ref=e138]
+            - generic [ref=e140]: 我的订单
+            - generic [ref=e141]: 查看订单详情
+          - generic [ref=e143] [cursor=pointer]:
+            - img [ref=e145]
+            - generic [ref=e148]: 地址管理
+            - generic [ref=e149]: 管理收寄地址
+          - generic [ref=e151] [cursor=pointer]:
+            - img [ref=e153]
+            - generic [ref=e155]: 个人中心
+            - generic [ref=e156]: 账户信息设置
+        - generic [ref=e157]:
+          - generic [ref=e159]:
+            - generic [ref=e160]: 最近订单
+            - generic [ref=e162] [cursor=pointer]: 查看全部
+          - generic [ref=e165]:
+            - table [ref=e167]:
+              - rowgroup [ref=e174]:
+                - row "订单号 收件地址 运费 状态 操作" [ref=e175]:
+                  - columnheader "订单号" [ref=e176]:
+                    - generic [ref=e177]: 订单号
+                  - columnheader "收件地址" [ref=e178]:
+                    - generic [ref=e179]: 收件地址
+                  - columnheader "运费" [ref=e180]:
+                    - generic [ref=e181]: 运费
+                  - columnheader "状态" [ref=e182]:
+                    - generic [ref=e183]: 状态
+                  - columnheader "操作" [ref=e184]:
+                    - generic [ref=e185]: 操作
+            - table [ref=e190]:
+              - rowgroup [ref=e197]:
+                - row "LD1779521411379247 山西省太原市小店区龙城大街99号 ¥1565.69 取件中 详情" [ref=e198]:
+                  - cell "LD1779521411379247" [ref=e199]:
+                    - generic [ref=e200]: LD1779521411379247
+                  - cell "山西省太原市小店区龙城大街99号" [ref=e201]:
+                    - generic [ref=e202]: 山西省太原市小店区龙城大街99号
+                  - cell "¥1565.69" [ref=e203]:
+                    - generic [ref=e204]: ¥1565.69
+                  - cell "取件中" [ref=e205]:
+                    - generic [ref=e208]: 取件中
+                  - cell "详情" [ref=e209]:
+                    - button "详情" [ref=e211] [cursor=pointer]:
+                      - generic [ref=e212]: 详情
+                - row "LD1779521071462354 山西省太原市小店区龙城大街99号 ¥1573.69 待签收 详情" [ref=e213]:
+                  - cell "LD1779521071462354" [ref=e214]:
+                    - generic [ref=e215]: LD1779521071462354
+                  - cell "山西省太原市小店区龙城大街99号" [ref=e216]:
+                    - generic [ref=e217]: 山西省太原市小店区龙城大街99号
+                  - cell "¥1573.69" [ref=e218]:
+                    - generic [ref=e219]: ¥1573.69
+                  - cell "待签收" [ref=e220]:
+                    - generic [ref=e223]: 待签收
+                  - cell "详情" [ref=e224]:
+                    - button "详情" [ref=e226] [cursor=pointer]:
+                      - generic [ref=e227]: 详情
+                - row "LD1779521024723950 山西省太原市小店区龙城大街99号 ¥1565.69 待接单 详情" [ref=e228]:
+                  - cell "LD1779521024723950" [ref=e229]:
+                    - generic [ref=e230]: LD1779521024723950
+                  - cell "山西省太原市小店区龙城大街99号" [ref=e231]:
+                    - generic [ref=e232]: 山西省太原市小店区龙城大街99号
+                  - cell "¥1565.69" [ref=e233]:
+                    - generic [ref=e234]: ¥1565.69
+                  - cell "待接单" [ref=e235]:
+                    - generic [ref=e238]: 待接单
+                  - cell "详情" [ref=e239]:
+                    - button "详情" [ref=e241] [cursor=pointer]:
+                      - generic [ref=e242]: 详情
+                - row "LD177952086347952 山西省太原市小店区龙城大街99号 ¥1565.69 已签收 详情" [ref=e243]:
+                  - cell "LD177952086347952" [ref=e244]:
+                    - generic [ref=e245]: LD177952086347952
+                  - cell "山西省太原市小店区龙城大街99号" [ref=e246]:
+                    - generic [ref=e247]: 山西省太原市小店区龙城大街99号
+                  - cell "¥1565.69" [ref=e248]:
+                    - generic [ref=e249]: ¥1565.69
+                  - cell "已签收" [ref=e250]:
+                    - generic [ref=e253]: 已签收
+                  - cell "详情" [ref=e254]:
+                    - button "详情" [ref=e256] [cursor=pointer]:
+                      - generic [ref=e257]: 详情
+                - row "LD1779519577818723 内蒙古自治区巴彦淖尔市乌拉特前旗乌拉山西站 ¥2267.51 已签收 详情" [ref=e258]:
+                  - cell "LD1779519577818723" [ref=e259]:
+                    - generic [ref=e260]: LD1779519577818723
+                  - cell "内蒙古自治区巴彦淖尔市乌拉特前旗乌拉山西站" [ref=e261]:
+                    - generic [ref=e262]: 内蒙古自治区巴彦淖尔市乌拉特前旗乌拉山西站
+                  - cell "¥2267.51" [ref=e263]:
+                    - generic [ref=e264]: ¥2267.51
+                  - cell "已签收" [ref=e265]:
+                    - generic [ref=e268]: 已签收
+                  - cell "详情" [ref=e269]:
+                    - button "详情" [ref=e271] [cursor=pointer]:
+                      - generic [ref=e272]: 详情
+  - alert [ref=e273]:
+    - img [ref=e275]
+    - paragraph [ref=e277]: 登录成功！

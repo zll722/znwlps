@@ -1,0 +1,33 @@
+[   20907ms] [WARNING] [Vue warn]: Unhandled error during execution of component event handler 
+  at <ElButton type="primary" loading=false class="login-btn"  ... > 
+  at <ElForm ref="formRef" model= {username: user1, password: admin123} rules= {username: Array(1), password: Array(1)}  ... > 
+  at <Login onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=f0fd243a:2224
+[   20912ms] Error: 用户名或密码错误
+    at service.interceptors.response.use.status (http://localhost:5173/src/utils/request.ts?t=1779355432924:38:27)
+    at async Axios.request (http://localhost:5173/node_modules/.vite/deps/axios.js?v=f0fd243a:2666:14)
+    at async handleLogin (http://localhost:5173/src/views/auth/Login.vue?t=1779355432924:40:22)
+[   95720ms] [LOG] WebSocket已连接 @ http://localhost:5173/src/utils/websocket.ts?t=1779353801766:16
+[  110448ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.Geocoder:0
+[  141500ms] [WARNING] [Vue warn]: Unhandled error during execution of component event handler 
+  at <ElButton type="primary" onClick=fn<submitReview> > 
+  at <ElFormItem> 
+  at <ElForm label-width="80px" > 
+  at <ElCard key=0 style= {margin-top: 16px} > 
+  at <ElCol span=14 > 
+  at <ElRow gutter=20 > 
+  at <OrderDetail onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=f0fd243a:2224
+[  141503ms] Error: 系统内部错误，请联系管理员
+    at service.interceptors.response.use.status (http://localhost:5173/src/utils/request.ts?t=1779355432924:38:27)
+    at async Axios.request (http://localhost:5173/node_modules/.vite/deps/axios.js?v=f0fd243a:2666:14)
+    at async submitReview (http://localhost:5173/src/views/user/OrderDetail.vue?t=1779355432924:89:7)
+[  258113ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/ws/info?t=1779356170132:0
+[  263123ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:5173/ws/info?t=1779356175142:0
+[  268349ms] [LOG] WebSocket已连接 @ http://localhost:5173/src/utils/websocket.ts?t=1779353801766:16

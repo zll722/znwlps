@@ -1,0 +1,27 @@
+[     949ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5173/favicon.ico:0
+[    1068ms] [WARNING] [Vue warn]: Invalid prop: validation failed for prop "type". Expected one of ["primary", "success", "info", "warning", "danger"], got value "". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_1_column_4 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 71, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[    1068ms] [WARNING] [Vue warn]: Invalid prop: custom validator check failed for prop "type". 
+  at <ElTag type="" size="small" > 
+  at <TableTdWrapper style= {} class="el-table_1_column_4 el-table__cell" key="1,3"  ... > 
+  at <ElTableBody context= {uid: 71, vnode: Object, type: Object, parent: Object, appContext: Object} highlight=false row-class-name=undefined  ... > 
+  at <ElScrollbar ref="scrollBarRef" view-style= {display: inline-block, verticalAlign: middle} wrap-style= {}  ... > 
+  at <ElTable data= [Object, Object, Object, Object, Object] stripe="" > 
+  at <ElCard style= {margin-top: 20px} > 
+  at <Home onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224

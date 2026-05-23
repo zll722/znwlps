@@ -1,0 +1,76 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+      - generic [ref=e9]: 快速物流
+    - menubar [ref=e10]:
+      - menuitem "首页" [ref=e11] [cursor=pointer]
+      - menuitem "寄件" [ref=e12] [cursor=pointer]
+      - menuitem "我的订单" [ref=e13] [cursor=pointer]
+      - menuitem "地址管理" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - img [ref=e18] [cursor=pointer]
+      - button "张三" [ref=e23] [cursor=pointer]:
+        - generic [ref=e25]: 张三
+  - main [ref=e26]:
+    - generic [ref=e28]:
+      - generic [ref=e30]:
+        - generic [ref=e32]:
+          - generic [ref=e33]: 订单详情
+          - generic:
+            - generic: 待接单
+        - generic [ref=e34]:
+          - table [ref=e37]:
+            - rowgroup [ref=e38]:
+              - row "订单号 LD1779354457869844" [ref=e39]:
+                - cell "订单号" [ref=e40]
+                - cell "LD1779354457869844" [ref=e41]
+              - row "寄件人 张三 / 13800138000 收件人 李四 / 13900139000" [ref=e42]:
+                - cell "寄件人" [ref=e43]
+                - cell "张三 / 13800138000" [ref=e44]
+                - cell "收件人" [ref=e45]
+                - cell "李四 / 13900139000" [ref=e46]
+              - row "寄件地址 北京市海淀区中关村大街1号" [ref=e47]:
+                - cell "寄件地址" [ref=e48]
+                - cell "北京市海淀区中关村大街1号" [ref=e49]
+              - row "收件地址 北京市朝阳区建国路88号" [ref=e50]:
+                - cell "收件地址" [ref=e51]
+                - cell "北京市朝阳区建国路88号" [ref=e52]
+              - row "物品类型 其他 重量 1 kg" [ref=e53]:
+                - cell "物品类型" [ref=e54]
+                - cell "其他" [ref=e55]
+                - cell "重量" [ref=e56]
+                - cell "1 kg" [ref=e57]
+              - row "距离 16.09 km 运费 ¥24.64" [ref=e58]:
+                - cell "距离" [ref=e59]
+                - cell "16.09 km" [ref=e60]
+                - cell "运费" [ref=e61]
+                - cell "¥24.64" [ref=e62]
+              - row "下单时间 2026-05-21 17:07 预计送达 2026-05-21 19:07" [ref=e63]:
+                - cell "下单时间" [ref=e64]
+                - cell "2026-05-21 17:07" [ref=e65]
+                - cell "预计送达" [ref=e66]
+                - cell "2026-05-21 19:07" [ref=e67]
+          - button "取消订单" [ref=e69] [cursor=pointer]:
+            - generic [ref=e70]: 取消订单
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e73]: 物流轨迹
+          - generic [ref=e74]:
+            - list
+            - generic [ref=e75]:
+              - img [ref=e77]
+              - paragraph [ref=e94]: 暂无轨迹信息
+        - generic [ref=e95]:
+          - generic [ref=e96]: 配送地图
+          - generic [ref=e98]:
+            - iframe [ref=e99]:
+              
+            - generic [ref=e101]:
+              - generic:
+                - generic "寄件地" [ref=e102]:
+                  - img [ref=e104]
+                - generic "收件地" [ref=e105]:
+                  - img [ref=e107]
+            - generic:
+              - img

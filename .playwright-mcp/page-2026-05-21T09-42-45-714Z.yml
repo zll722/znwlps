@@ -1,0 +1,139 @@
+- generic [ref=e69]:
+  - complementary [ref=e70]:
+    - generic [ref=e71] [cursor=pointer]:
+      - img [ref=e73]
+      - generic [ref=e75]: 物流管理系统
+    - menubar [ref=e76]:
+      - menuitem "数据总览" [ref=e77] [cursor=pointer]:
+        - img [ref=e79]
+        - text: 数据总览
+      - menuitem "用户管理" [expanded] [ref=e81]:
+        - generic [ref=e82] [cursor=pointer]:
+          - img [ref=e84]
+          - generic [ref=e86]: 用户管理
+          - img [ref=e88]
+        - menu [ref=e462]:
+          - menuitem "普通用户" [ref=e460] [cursor=pointer]
+          - menuitem "配送员" [active] [ref=e461] [cursor=pointer]
+      - menuitem "订单管理" [ref=e90] [cursor=pointer]:
+        - img [ref=e92]
+        - text: 订单管理
+      - menuitem "智能派单" [ref=e94] [cursor=pointer]:
+        - img [ref=e96]
+        - text: 智能派单
+      - menuitem "仓储管理" [ref=e98]:
+        - generic [ref=e99] [cursor=pointer]:
+          - img [ref=e101]
+          - generic [ref=e105]: 仓储管理
+          - img [ref=e107]
+      - menuitem "车辆管理" [ref=e109] [cursor=pointer]:
+        - img [ref=e111]
+        - text: 车辆管理
+      - menuitem "异常管理" [ref=e113] [cursor=pointer]:
+        - img [ref=e115]
+        - text: 异常管理
+      - menuitem "统计报表" [ref=e117] [cursor=pointer]:
+        - img [ref=e119]
+        - text: 统计报表
+      - menuitem "系统配置" [ref=e121] [cursor=pointer]:
+        - img [ref=e123]
+        - text: 系统配置
+  - generic [ref=e125]:
+    - generic [ref=e126]:
+      - generic [ref=e127]:
+        - img [ref=e129] [cursor=pointer]
+        - navigation "面包屑" [ref=e131]:
+          - generic [ref=e132]:
+            - link "首页" [ref=e133]
+            - text: /
+          - link "配送员管理" [ref=e538]
+      - generic [ref=e136]:
+        - img [ref=e139] [cursor=pointer]
+        - button "系统管理员" [ref=e144] [cursor=pointer]:
+          - generic [ref=e146]: 系统管理员
+    - main [ref=e147]:
+      - generic [ref=e539]:
+        - generic [ref=e541]:
+          - generic [ref=e542]: 配送员管理
+          - generic [ref=e543]:
+            - generic [ref=e545] [cursor=pointer]:
+              - generic:
+                - combobox [ref=e547]
+                - generic [ref=e548]: 认证状态
+              - img [ref=e551]
+            - generic [ref=e554]:
+              - img [ref=e557]
+              - textbox "搜索姓名" [ref=e559]
+        - generic [ref=e561]:
+          - generic [ref=e563]:
+            - table [ref=e565]:
+              - rowgroup [ref=e577]:
+                - row "ID 姓名 手机号 服务区域 评分 完单数 认证状态 在线 账号 操作" [ref=e578]:
+                  - columnheader "ID" [ref=e579]:
+                    - generic [ref=e580]: ID
+                  - columnheader "姓名" [ref=e581]:
+                    - generic [ref=e582]: 姓名
+                  - columnheader "手机号" [ref=e583]:
+                    - generic [ref=e584]: 手机号
+                  - columnheader "服务区域" [ref=e585]:
+                    - generic [ref=e586]: 服务区域
+                  - columnheader "评分" [ref=e587]:
+                    - generic [ref=e588]: 评分
+                  - columnheader "完单数" [ref=e589]:
+                    - generic [ref=e590]: 完单数
+                  - columnheader "认证状态" [ref=e591]:
+                    - generic [ref=e592]: 认证状态
+                  - columnheader "在线" [ref=e593]:
+                    - generic [ref=e594]: 在线
+                  - columnheader "账号" [ref=e595]:
+                    - generic [ref=e596]: 账号
+                  - columnheader "操作" [ref=e597]:
+                    - generic [ref=e598]: 操作
+            - table [ref=e603]:
+              - rowgroup [ref=e615]:
+                - row "3 李四 driver1 北京市海淀区 5 0 已通过 在线 正常 禁用 删除" [ref=e616]:
+                  - cell "3" [ref=e617]:
+                    - generic [ref=e618]: "3"
+                  - cell "李四" [ref=e619]:
+                    - generic [ref=e620]: 李四
+                  - cell "driver1" [ref=e621]:
+                    - generic [ref=e622]: driver1
+                  - cell "北京市海淀区" [ref=e623]:
+                    - generic [ref=e624]: 北京市海淀区
+                  - cell "5" [ref=e625]:
+                    - slider "rating" [disabled] [ref=e627]:
+                      - img [ref=e630]
+                      - img [ref=e634]
+                      - img [ref=e638]
+                      - img [ref=e642]
+                      - img [ref=e646]
+                  - cell "0" [ref=e648]:
+                    - generic [ref=e649]: "0"
+                  - cell "已通过" [ref=e650]:
+                    - generic [ref=e651]:
+                      - generic:
+                        - generic: 已通过
+                  - cell "在线" [ref=e652]:
+                    - generic [ref=e654]:
+                      - text: 在线
+                      - superscript [ref=e655]
+                  - cell "正常" [ref=e656]:
+                    - generic [ref=e657]:
+                      - generic:
+                        - generic: 正常
+                  - cell "禁用 删除" [ref=e658]:
+                    - generic [ref=e659]:
+                      - button "禁用" [ref=e660] [cursor=pointer]:
+                        - generic [ref=e661]: 禁用
+                      - button "删除" [ref=e662] [cursor=pointer]:
+                        - generic [ref=e663]: 删除
+          - generic [ref=e664]:
+            - generic [ref=e665]: 共 1 条
+            - button "上一页" [disabled] [ref=e666]:
+              - generic:
+                - img
+            - list [ref=e667]:
+              - listitem "第 1 页" [ref=e668]: "1"
+            - button "下一页" [disabled] [ref=e669]:
+              - generic:
+                - img

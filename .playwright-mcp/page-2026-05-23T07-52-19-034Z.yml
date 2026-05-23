@@ -1,0 +1,99 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5] [cursor=pointer]:
+      - img [ref=e7]
+      - generic [ref=e9]: 快速物流
+    - menubar [ref=e10]:
+      - menuitem "首页" [ref=e11] [cursor=pointer]
+      - menuitem "寄件" [ref=e12] [cursor=pointer]
+      - menuitem "我的订单" [ref=e13] [cursor=pointer]
+      - menuitem "地址管理" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - img [ref=e18] [cursor=pointer]
+      - button "张三" [ref=e23] [cursor=pointer]:
+        - generic [ref=e25]: 张三
+  - main [ref=e26]:
+    - generic [ref=e28]:
+      - generic [ref=e30]:
+        - generic [ref=e31]: 填写寄件信息
+        - generic [ref=e33]:
+          - separator [ref=e34]:
+            - generic [ref=e35]:
+              - text: 寄件方信息
+              - button "从地址簿选择" [ref=e36] [cursor=pointer]:
+                - generic [ref=e37]: 从地址簿选择
+          - generic [ref=e38]:
+            - generic [ref=e39]: "* 寄件人"
+            - textbox "* 寄件人" [ref=e43]:
+              - /placeholder: 寄件人姓名
+              - text: 张三
+          - generic [ref=e44]:
+            - generic [ref=e45]: "* 联系电话"
+            - textbox "* 联系电话" [ref=e49]:
+              - /placeholder: 寄件人手机号
+          - generic [ref=e50]:
+            - generic [ref=e51]: "* 寄件地址"
+            - combobox [ref=e53]:
+              - textbox "* 寄件地址" [ref=e56]:
+                - /placeholder: 输入地址关键词搜索
+          - separator [ref=e58]:
+            - generic [ref=e59]:
+              - text: 收件方信息
+              - button "从地址簿选择" [ref=e60] [cursor=pointer]:
+                - generic [ref=e61]: 从地址簿选择
+          - generic [ref=e62]:
+            - generic [ref=e63]: "* 收件人"
+            - textbox "* 收件人" [ref=e67]:
+              - /placeholder: 收件人姓名
+          - generic [ref=e68]:
+            - generic [ref=e69]: "* 联系电话"
+            - textbox "* 联系电话" [ref=e73]:
+              - /placeholder: 收件人手机号
+          - generic [ref=e74]:
+            - generic [ref=e75]: "* 收件地址"
+            - combobox [ref=e77]:
+              - textbox "* 收件地址" [ref=e80]:
+                - /placeholder: 输入地址关键词搜索
+          - separator [ref=e82]:
+            - generic [ref=e83]: 物品信息
+          - generic [ref=e84]:
+            - generic [ref=e86]:
+              - generic [ref=e87]: 物品类型
+              - generic [ref=e90] [cursor=pointer]:
+                - generic:
+                  - combobox "物品类型" [ref=e92]
+                  - generic [ref=e93]: 其他
+                - img [ref=e96]
+            - generic [ref=e99]:
+              - generic [ref=e100]: 重量(kg)
+              - generic [ref=e102]:
+                - button "减少数值" [ref=e103] [cursor=pointer]:
+                  - img [ref=e105]
+                - button "增加数值" [ref=e107] [cursor=pointer]:
+                  - img [ref=e109]
+                - spinbutton "重量(kg)" [ref=e113]: "1.0"
+          - generic [ref=e114]:
+            - generic [ref=e115]: 备注
+            - textbox "备注" [ref=e118]:
+              - /placeholder: 例如：易碎品，轻拿轻放
+      - generic [ref=e120]:
+        - generic [ref=e121]: 费用预估
+        - generic [ref=e122]:
+          - generic [ref=e123]:
+            - generic [ref=e124]:
+              - generic [ref=e125]: 配送距离
+              - generic [ref=e126]: "- km"
+            - generic [ref=e127]:
+              - generic [ref=e128]: 物品重量
+              - generic [ref=e129]: 1 kg
+            - separator [ref=e130]
+            - generic [ref=e131]:
+              - generic [ref=e132]: 预估运费
+              - generic [ref=e133]: ¥ --
+          - button "请先选择寄收地址" [disabled] [ref=e134]:
+            - generic [ref=e135]: 请先选择寄收地址
+          - button "提交订单并支付" [ref=e136] [cursor=pointer]:
+            - generic [ref=e137]: 提交订单并支付
+          - generic [ref=e138]:
+            - img [ref=e140]
+            - generic [ref=e142]: 基础运费8元，超5km每km加1.5元，超5kg每kg加2元

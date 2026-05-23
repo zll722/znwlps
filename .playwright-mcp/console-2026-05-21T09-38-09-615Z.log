@@ -1,0 +1,14 @@
+[    3052ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.Geocoder:0
+[   94409ms] [WARNING] [Vue warn]: Property "reviewed" was accessed during render but is not defined on instance. 
+  at <ElCard key=0 style= {margin-top: 16px} > 
+  at <ElCol span=14 > 
+  at <ElRow gutter=20 > 
+  at <OrderDetail onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=f0fd243a:2224
+[  105718ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.Geocoder:0
+[  109765ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.Geocoder:0
+[  120770ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.Geocoder:0

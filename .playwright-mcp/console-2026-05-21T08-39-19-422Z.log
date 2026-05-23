@@ -1,0 +1,11 @@
+[   28963ms] [WARNING] [Vue warn]: Unhandled error during execution of component event handler 
+  at <ElButton type="primary" loading=false class="login-btn"  ... > 
+  at <ElForm ref="formRef" model= {username: admin, password: admin123} rules= {username: Array(1), password: Array(1)}  ... > 
+  at <Login onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=714404fa:2224
+[   28966ms] Error: 系统内部错误，请联系管理员
+    at service.interceptors.response.use.status (http://localhost:5173/src/utils/request.ts:26:27)
+    at async Axios.request (http://localhost:5173/node_modules/.vite/deps/axios.js?v=714404fa:2666:14)
+    at async handleLogin (http://localhost:5173/src/views/auth/Login.vue:40:22)

@@ -1,0 +1,35 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - img [ref=e7]
+      - generic [ref=e9]: 配送员工作台
+    - menubar [ref=e10]:
+      - menuitem "我的任务" [ref=e11] [cursor=pointer]
+      - menuitem "业绩统计" [ref=e12] [cursor=pointer]
+      - menuitem "个人中心" [ref=e13] [cursor=pointer]
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - switch
+        - generic [ref=e17] [cursor=pointer]: 离线
+        - generic [ref=e21] [cursor=pointer]: 在线
+      - img [ref=e24] [cursor=pointer]
+      - button [ref=e29] [cursor=pointer]
+  - main [ref=e31]:
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - tablist [ref=e37]:
+          - tab "待接单" [selected] [ref=e39]
+          - tab "配送中" [ref=e40]
+          - tab "已完成" [ref=e41]
+        - generic:
+          - tabpanel "待接单"
+      - generic [ref=e42]:
+        - generic [ref=e43]: 共 0 条
+        - button "上一页" [disabled] [ref=e44]:
+          - generic:
+            - img
+        - list [ref=e45]:
+          - listitem "第 1 页" [ref=e46]: "1"
+        - button "下一页" [disabled] [ref=e47]:
+          - generic:
+            - img

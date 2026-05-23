@@ -1,0 +1,52 @@
+[     633ms] [WARNING] [Vue warn]: Unhandled error during execution of mounted hook 
+  at <OrderDetail onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[     642ms] Uncaught (in promise) Error: Invalid Object: LngLat(NaN, NaN)
+    at r (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:95365)
+    at u (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:592444)
+    at u.xS (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:590071)
+    at u.bS (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:590216)
+    at R.rD (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:923182)
+    at R (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:923759)
+    at initMap (http://localhost:5173/src/views/user/OrderDetail.vue?t=1779532292264:76:8)
+    at loadData (http://localhost:5173/src/views/user/OrderDetail.vue?t=1779532292264:52:6)
+[    1146ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0
+[  231914ms] [WARNING] [Vue warn]: Unhandled error during execution of mounted hook 
+  at <OrderDetail onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[  231963ms] Uncaught (in promise) Error: Invalid Object: LngLat(NaN, NaN)
+    at r (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:95365)
+    at u (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:592444)
+    at u.xS (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:590071)
+    at u.bS (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:590216)
+    at R.rD (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:923182)
+    at R (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:923759)
+    at initMap (http://localhost:5173/src/views/user/OrderDetail.vue?t=1779532963459:76:8)
+    at loadData (http://localhost:5173/src/views/user/OrderDetail.vue?t=1779532963459:52:6)
+[  232529ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0
+[  240758ms] [WARNING] [Vue warn]: Unhandled error during execution of mounted hook 
+  at <OrderDetail onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[  240811ms] Uncaught (in promise) Error: Invalid Object: LngLat(NaN, NaN)
+    at r (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:95365)
+    at u (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:592444)
+    at u.xS (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:590071)
+    at u.bS (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:590216)
+    at R.rD (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:923182)
+    at R (https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0:923759)
+    at initMap (http://localhost:5173/src/views/user/OrderDetail.vue?t=1779532972260:77:8)
+    at loadData (http://localhost:5173/src/views/user/OrderDetail.vue?t=1779532972260:53:6)
+[  241080ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0
+[  256221ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0

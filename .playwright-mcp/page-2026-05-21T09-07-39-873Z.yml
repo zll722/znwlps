@@ -1,0 +1,67 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5] [cursor=pointer]:
+        - img [ref=e7]
+        - generic [ref=e9]: 快速物流
+      - menubar [ref=e10]:
+        - menuitem "首页" [ref=e11] [cursor=pointer]
+        - menuitem "寄件" [ref=e12] [cursor=pointer]
+        - menuitem "我的订单" [ref=e13] [cursor=pointer]
+        - menuitem "地址管理" [ref=e14] [cursor=pointer]
+      - generic [ref=e15]:
+        - img [ref=e18] [cursor=pointer]
+        - button "张三" [ref=e23] [cursor=pointer]:
+          - generic [ref=e25]: 张三
+    - main [ref=e26]:
+      - generic [ref=e136]:
+        - generic [ref=e138]:
+          - generic [ref=e139]: 我的订单
+          - radiogroup "radio-group" [ref=e140]:
+            - generic [ref=e141]:
+              - radio "全部" [checked] [ref=e142]
+              - generic [ref=e143] [cursor=pointer]: 全部
+            - generic [ref=e144]:
+              - radio "待接单" [ref=e145]
+              - generic [ref=e146] [cursor=pointer]: 待接单
+            - generic [ref=e147]:
+              - radio "配送中" [ref=e148]
+              - generic [ref=e149] [cursor=pointer]: 配送中
+            - generic [ref=e150]:
+              - radio "已完成" [ref=e151]
+              - generic [ref=e152] [cursor=pointer]: 已完成
+            - generic [ref=e153]:
+              - radio "已取消" [ref=e154]
+              - generic [ref=e155] [cursor=pointer]: 已取消
+        - generic [ref=e156]:
+          - generic [ref=e157] [cursor=pointer]:
+            - generic [ref=e159]: LD1779354457869844
+            - generic [ref=e160]:
+              - generic [ref=e161]:
+                - img [ref=e163]
+                - generic [ref=e166]: 北京市海淀区中关村大街1号
+              - generic [ref=e167]: ↓
+              - generic [ref=e168]:
+                - img [ref=e170]
+                - generic [ref=e173]: 北京市朝阳区建国路88号
+            - generic [ref=e174]:
+              - generic [ref=e175]: ¥24.64
+              - generic [ref=e176]: 05-21 17:07
+              - button "取消" [ref=e178]:
+                - generic [ref=e179]: 取消
+          - generic [ref=e180]:
+            - generic [ref=e181]: 共 1 条
+            - button "上一页" [disabled] [ref=e182]:
+              - generic:
+                - img
+            - list [ref=e183]:
+              - listitem "第 1 页" [ref=e184]: "1"
+            - button "下一页" [disabled] [ref=e185]:
+              - generic:
+                - img
+  - alert [ref=e186]:
+    - img [ref=e188]
+    - paragraph [ref=e190]: 订单创建成功，正在模拟支付...
+  - alert [ref=e191]:
+    - img [ref=e193]
+    - paragraph [ref=e195]: 支付成功！订单已提交，等待配送员接单

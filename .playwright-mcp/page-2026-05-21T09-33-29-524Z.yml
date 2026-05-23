@@ -1,0 +1,77 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e74]:
+    - banner [ref=e75]:
+      - generic [ref=e76] [cursor=pointer]:
+        - img [ref=e78]
+        - generic [ref=e80]: 快速物流
+      - menubar [ref=e81]:
+        - menuitem "首页" [ref=e82] [cursor=pointer]
+        - menuitem "寄件" [ref=e83] [cursor=pointer]
+        - menuitem "我的订单" [ref=e84] [cursor=pointer]
+        - menuitem "地址管理" [ref=e85] [cursor=pointer]
+      - generic [ref=e86]:
+        - img [ref=e89] [cursor=pointer]
+        - button "张三" [ref=e94] [cursor=pointer]:
+          - generic [ref=e96]: 张三
+    - main [ref=e97]:
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - generic [ref=e103]:
+            - generic [ref=e104]:
+              - heading "你好，张三 👋" [level=2] [ref=e105]
+              - paragraph [ref=e106]: 欢迎使用智能物流配送系统，快速寄件，安心等待。
+              - button "立即寄件" [ref=e107] [cursor=pointer]:
+                - generic [ref=e108]:
+                  - img [ref=e110]
+                  - text: 立即寄件
+            - img [ref=e113]
+          - generic [ref=e116]:
+            - generic [ref=e120]:
+              - img [ref=e122]
+              - generic [ref=e124]:
+                - generic [ref=e125]: "0"
+                - generic [ref=e126]: 进行中订单
+            - generic [ref=e130]:
+              - img [ref=e132]
+              - generic [ref=e135]:
+                - generic [ref=e136]: "1"
+                - generic [ref=e137]: 已完成
+            - generic [ref=e141]:
+              - img [ref=e143]
+              - generic [ref=e146]:
+                - generic [ref=e147]: "0"
+                - generic [ref=e148]: 已取消
+        - generic [ref=e149]:
+          - generic [ref=e151]:
+            - generic [ref=e152]: 最近订单
+            - generic [ref=e154] [cursor=pointer]: 查看全部
+          - generic [ref=e157]:
+            - table [ref=e159]:
+              - rowgroup [ref=e166]:
+                - row "订单号 收件地址 运费 状态 操作" [ref=e167]:
+                  - columnheader "订单号" [ref=e168]:
+                    - generic [ref=e169]: 订单号
+                  - columnheader "收件地址" [ref=e170]:
+                    - generic [ref=e171]: 收件地址
+                  - columnheader "运费" [ref=e172]:
+                    - generic [ref=e173]: 运费
+                  - columnheader "状态" [ref=e174]:
+                    - generic [ref=e175]: 状态
+                  - columnheader "操作" [ref=e176]:
+                    - generic [ref=e177]: 操作
+            - table [ref=e182]:
+              - rowgroup [ref=e189]:
+                - row "LD1779354457869844 北京市朝阳区建国路88号 ¥24.64 详情" [ref=e190]:
+                  - cell "LD1779354457869844" [ref=e191]:
+                    - generic [ref=e192]: LD1779354457869844
+                  - cell "北京市朝阳区建国路88号" [ref=e193]:
+                    - generic [ref=e194]: 北京市朝阳区建国路88号
+                  - cell "¥24.64" [ref=e195]:
+                    - generic [ref=e196]: ¥24.64
+                  - cell [ref=e197]
+                  - cell "详情" [ref=e199]:
+                    - button "详情" [ref=e201] [cursor=pointer]:
+                      - generic [ref=e202]: 详情
+  - alert [ref=e203]:
+    - img [ref=e205]
+    - paragraph [ref=e207]: 登录成功！

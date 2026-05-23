@@ -1,0 +1,32 @@
+[     215ms] [WARNING] ElementPlusError: [el-radio] [API] label act as value is about to be deprecated in version 3.0.0, please use value instead.
+For more detail, please visit: https://element-plus.org/en-US/component/radio.html
+
+    at debugWarn (http://localhost:5173/node_modules/.vite/deps/chunk-2H22H4BR.js?v=fe163a2f:8808:37)
+    at watch.immediate (http://localhost:5173/node_modules/.vite/deps/chunk-2H22H4BR.js?v=fe163a2f:9902:14)
+    at callWithErrorHandling (http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2372:19)
+    at callWithAsyncErrorHandling (http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2379:17)
+    at baseWatchOptions.call (http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:3064:47)
+    at job (http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2102:18)
+    at watch (http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2137:7)
+    at doWatch (http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:3092:23)
+    at watch2 (http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:3025:10)
+    at useDeprecated (http://localhost:5173/node_modules/.vite/deps/chunk-2H22H4BR.js?v=fe163a2f:9901:3) @ http://localhost:5173/node_modules/.vite/deps/chunk-2H22H4BR.js?v=fe163a2f:8808
+[     251ms] [WARNING] [Vue warn]: Invalid prop: validation failed for prop "type". Expected one of ["primary", "success", "info", "warning", "danger"], got value "". 
+  at <ElTag type="" size="small" > 
+  at <ElCard> 
+  at <MyOrders onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[     251ms] [WARNING] [Vue warn]: Invalid prop: custom validator check failed for prop "type". 
+  at <ElTag type="" size="small" > 
+  at <ElCard> 
+  at <MyOrders onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <UserLayout onVnodeUnmounted=fn<onVnodeUnmounted> ref=Ref< Proxy(Object) > > 
+  at <RouterView> 
+  at <ElConfigProvider locale= {name: zh-cn, el: Object} > 
+  at <App> @ http://localhost:5173/node_modules/.vite/deps/chunk-UC4PQXLF.js?v=fe163a2f:2224
+[   14022ms] [WARNING] Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently @ https://webapi.amap.com/maps?v=2.0&key=8db8eb37ebc870eca7f23d81e4a81c38&plugin=AMap.Driving,AMap.Riding,AMap.HeatMap,AMap.Geocoder,AMap.AutoComplete,AMap.PlaceSearch:0
